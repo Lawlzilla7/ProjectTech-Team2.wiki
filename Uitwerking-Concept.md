@@ -14,3 +14,22 @@ Welke nieuwe auto ga ik kopen?
 * Als ik een nieuwe auto zoek, wil ik favorieten opslaan zodat ik deze kan vergelijken bij de dealer.
 * Als ik een nieuwe auto zoek, wil ik kunnen filteren op prijs zodat ik een keuze kan maken binnen mijn budget.
 * Als ik een nieuwe auto wil kopen, wil ik weten wat anderen vinden van de auto, zodat ik dat mee kan laten wegen in het maken van mijn keuze.
+
+## Componenten
+
+### Frontend
+* Filteren = auto in elkaar zetten - 
+* Sorteren = op basis van prijs etc. - 
+* Animaties bij het laden van de content 
+* Gedetailleerde Micro Interacties (Feedback, Feedforward bij interactie)
+* Je gebruikt twee of meer verschillende User Interface events (drag, drop, swipe, keyboard event, onExit)
+
+### Backend
+* Account maken / inloggen
+* favorieten opslaan
+* Node, Npm en Express worden gebruikt om een webserver te creëren die zonder fouten draait en pagina's bedient voor meerdere routes, 
+* inclusief een 404-pagina en routes met behulp van een routeparameter of querystring.
+* Een template-engine wordt gebruikt om eenvoudige dynamische pagina's te renderen.
+* Gegevens opslaan
+* Basale beveiligingsmaatregelen om ervoor te zorgen dat toegangsinformatie tot de database privé wordt gehouden.
+
