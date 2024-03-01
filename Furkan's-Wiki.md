@@ -14,6 +14,6 @@ Daarna heb ik dit uitgewerkt en het gecodeerd het enige wat er nog niet inzit op
 
 Er zitten een paar verschillen in zoals de knop is net iets kleiner en de tekst is groter omdat het beter past op een mobiel scherm. De knoppen bovenaan zijn op dit moment nog place holders en daar komen iconen voor op de plek.
 
-# Code van knop
+## Code van knop
 Voor de code hiervan check commit 1bcac57
 
