@@ -15,27 +15,5 @@ Daarna heb ik dit uitgewerkt en het gecodeerd het enige wat er nog niet inzit op
 Er zitten een paar verschillen in zoals de knop is net iets kleiner en de tekst is groter omdat het beter past op een mobiel scherm. De knoppen bovenaan zijn op dit moment nog place holders en daar komen iconen voor op de plek.
 
 # Code van knop
-`.StartButton {
-    /* background-color: whitesmoke;
-    box-shadow: 0px 10px 20px -3px rgba(0,0,0,0.1);  */
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 0.625rem 3.75rem;
-    /* box-shadow: 0 1px 8px #000000; */
-    background-color: #A24492;
-    z-index: 99;
-    position: fixed;
-    width: 50%;
-    border-radius: 4.0625rem;
-    margin-bottom: 8em;
-    margin-left: auto;
-    margin-right: auto;
-    bottom: 0;
-    left: 0;
-    right: 0;
+Voor de code hiervan check commit 1bcac57
 
-    color: white;
-    font-size: larger;
-    border: none;
-}`
