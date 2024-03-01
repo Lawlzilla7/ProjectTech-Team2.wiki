@@ -2,7 +2,7 @@ Furkan
 
 # Blok tech
 
-# Furkan Tura log 1-3 2024
+# Ontwerpen en uitwerking begin scherm 1-3 2024
 
 Ik heb gewerkt aan de zerostate pagina. Eerste heb ik het aan het ontwerp van de pagina in Figma, Het logo moet centraal staan vandaar dat het zo groot in het midden staat met de titel erachter met wat overlap voor diepte.
 
