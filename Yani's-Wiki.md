@@ -2,17 +2,17 @@
 
 Nadat we hadden besloten dat wij een auto pagina wilde gaan maken ben ik samen met Furkan gelijk aan de slag gegaan om te schetsen en onderzoeken wat wij voor pagina willen gaan maken. De eerste schets hieronder laat al bijna de volledige flow zien, hier worden zeker nog wat aanpassingen van gemaakt maar we hebben op dit punt in ieder geval een idee.
 
-![projecttechschets1.jpeg](https://prod-files-secure.s3.us-west-2.amazonaws.com/9f36eadd-be0a-40f1-abd6-18fc213c88d4/f729f639-db1c-4f8e-8d2a-0f2cb9ea70fd/projecttechschets1.jpeg)
+![image](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150791730/ca0648f3-ba8e-4b0e-917e-e0c9823765be)
 
 Hieronder zie je de tweede schets, hiermee wilde ik ons main idee laten zien waarmee je je eigen auto volledig kunt bouwen door middel van 3 sliders.
 
-![projecttechschets2.jpeg](https://prod-files-secure.s3.us-west-2.amazonaws.com/9f36eadd-be0a-40f1-abd6-18fc213c88d4/e48cdf5b-1b00-484a-ab85-b40cf74c4b44/projecttechschets2.jpeg)
+![image](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150791730/cb09a50d-bdce-4721-9006-ce12b4e412ed)
 
 ## Begin van prototype in XD (Donderdag 22 februari)
 
 In XD heb ik een klein beginnetje gemaakt van de 3 main pagina’s, voornamelijk de verdeling van alle optie’s. Vanaf hier ga ik verder in Figma en zal ik deze basis erin meenemen.
 
-![eersteprojecttechprototype.jpeg](https://prod-files-secure.s3.us-west-2.amazonaws.com/9f36eadd-be0a-40f1-abd6-18fc213c88d4/31e70c52-c563-4b4f-b2cd-8f32b698ef68/eersteprojecttechprototype.jpeg)
+![image](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150791730/53c9fc3a-cade-4647-802d-489fb469a224)
 
 ## Begin prototype verder in Figma (Vrijdag 1 maart)
 
