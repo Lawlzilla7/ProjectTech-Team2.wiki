@@ -18,4 +18,5 @@ In XD heb ik een klein beginnetje gemaakt van de 3 main pagina’s, voornamelijk
 
 Samen met Furkan en Kenza hebben we wat aanpassingen gemaakt in het prototype. Furkan heeft de nieuwe Flaming Wheels zero state gemaakt, ik ben verder gegaan met de resultaten pagina van de build + filter en Kenza is op het moment ook nog bezig met de account pagina aanpassen.
 
-![Screenshot 2024-03-01 at 11.39.35.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/9f36eadd-be0a-40f1-abd6-18fc213c88d4/03abda88-44b4-4642-b37d-3ad49e49e966/Screenshot_2024-03-01_at_11.39.35.png)
+![image](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150791730/699823a5-74ef-41fc-98c8-766496681595)
+
