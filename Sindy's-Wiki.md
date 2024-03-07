@@ -1,15 +1,13 @@
 # Procesverslag Project Tech Sindy
-## CMD 2024, Jaar 2 Blok 4
+
+CMD 2024, Jaar 2 Blok 4
+
+Auteur: Sindy de Jong (500895558)
+Link naar mijn github: 
+
+Datum: 2024
 
 Markdown cheat cheet: [Hulp bij het schrijven van Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
-
-
-## Auteur:
-Sindy de Jong
-
-## Datum: 
-2024
-
 
 ***
 
@@ -83,18 +81,21 @@ Doelen:
 <details open>
   <summary> Formulier "add movie" aanmaken </summary>
 
-  ### Formulier:
+  ### Formulier aanmaken:
   Ik heb de voorbeeld html en css code voor een formulier gebruikt van de [voorbeeld code op DLO](https://scrimba.com/scrim/co3f042a6a22d4846e9104959).
- 
+
+Het ingevulde formulier ziet er zo uit:
+
+![form1](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/05882b09-ae13-47a0-91b7-b4ec78470f49)
+
   ### Data uit formulier weergeven:
   De ingevoerde data uit het formulier wordt na het versturen weergeven op een pagina:
+
 ![addedmovie1](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/a28c9626-03b9-42ee-9d1f-8e970312d7e3)
-
-![addedmovie1](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/af18a4f3-1f43-4c55-abeb-30d7674235cb)
-
 
   Dat heb ik gedaan met deze code: 
 
+<img width="408" alt="addedmoviecode" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/29513eeb-32c4-465f-ae33-a0410703e8c2">
 
 </details>
 
@@ -102,7 +103,7 @@ Doelen:
   <summary> Database verbinden </summary>
 
   ### Database verbinden:
-  link naar de website die je gaat namaken óf de naam/omschrijving van je eigen ontwerp
+  Ik heb mijn eigen database aangemaakt 
 
   #### Error uri met .env
   Ik had 
