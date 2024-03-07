@@ -1,4 +1,4 @@
-# Procesverslag Project Tech
+# Procesverslag Project Tech Sindy
 ## CMD 2024, Jaar 2 Blok 4
 
 Markdown cheat cheet: [Hulp bij het schrijven van Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
@@ -81,32 +81,59 @@ Sindy de Jong
 Doelen:
 
 <details close>
+  <summary> Formulier aanmaken </summary>
+
+  ### Formulier:
+  link naar de website die je gaat namaken óf de naam/omschrijving van je eigen ontwerp
+ 
+  ### Data uit formulier weergeven:
+</details>
+
+<details close>
   <summary> Database verbinden </summary>
 
   ### Database verbinden:
   link naar de website die je gaat namaken óf de naam/omschrijving van je eigen ontwerp
 
   ### Error uri met .env
-  hier de naam van de pagina  
+  Ik had 
+<img width="1224" alt="uri_error1" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/54a1b6fb-ce40-436c-9871-8242940a5ac6">
 
- 
+ ### Oplossing error
+deded
+
 </details>
+
 
 ***
 
 # Week 4
-Doel: 
+Doelen: 
 
 <details close>
   <summary> Data opslaan in database MongoDB </summary>
 
-  ### Data opslaan in database MongoDB:
+  ### Data uit formulier opslaan in database MongoDB:
   link naar de website die je gaat namaken óf de naam/omschrijving van je eigen ontwerp
 
   #### Error uri met .env
   hier de naam van de pagina  
   <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="omschrijving van de pagina">
- 
+</details>
+
+<details close>
+  <summary> Aanmelden en inloggen </summary>
+
+  ### Data uit aanmeld formulier opslaan in database MongoDB:
+  link naar de website die je gaat namaken óf de naam/omschrijving van je eigen ontwerp
+
+  #### Error uri met .env
+  hier de naam van de pagina  
+  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="omschrijving van de pagina">
+
+  ### Inloggen met gegeven uit de database:
+  link naar de website die je gaat namaken óf de naam/omschrijving van je eigen ontwerp
+
 </details>
 
 ***
