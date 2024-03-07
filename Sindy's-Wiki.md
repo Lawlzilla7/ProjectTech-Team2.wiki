@@ -14,7 +14,7 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
 Doel: 
 
 <details close>
-  <summary> Database verbinden </summary>
+  <summary> ### Database verbinden </summary>
 
   ### Je opdracht:
   link naar de website die je gaat namaken óf de naam/omschrijving van je eigen ontwerp
