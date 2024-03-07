@@ -149,19 +149,17 @@ De code ziet er dan zo uit:
   ### Data uit aanmeld formulier opslaan in database MongoDB:
   link naar de website die je gaat namaken óf de naam/omschrijving van je eigen ontwerp
 
-  #### Error uri met .env
-  hier de naam van de pagina  
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="omschrijving van de pagina">
-
   ### Inloggen met gegevens uit de database:
-  link naar de website die je gaat namaken óf de naam/omschrijving van je eigen ontwerp
+  Bla vla..
 
 </details>
 
 ***
 
 # Week 5
+
 Doelen: 
+
 - Aanmelden en inloggen compleet 
 - Lijst van alle toegevoegde films laten zien op pagina (handig voor favorieten feature later)
 - Item verwijderen uit database 
