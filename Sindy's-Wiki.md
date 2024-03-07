@@ -80,13 +80,22 @@ Sindy de Jong
 
 Doelen:
 
-<details close>
-  <summary> Formulier aanmaken </summary>
+<details open>
+  <summary> Formulier "add movie" aanmaken </summary>
 
   ### Formulier:
-  link naar de website die je gaat namaken óf de naam/omschrijving van je eigen ontwerp
+  Ik heb de voorbeeld html en css code voor een formulier gebruikt van de [voorbeeld code op DLO](https://scrimba.com/scrim/co3f042a6a22d4846e9104959).
  
   ### Data uit formulier weergeven:
+  De ingevoerde data uit het formulier wordt na het versturen weergeven op een pagina:
+![addedmovie1](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/a28c9626-03b9-42ee-9d1f-8e970312d7e3)
+
+![addedmovie1](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/af18a4f3-1f43-4c55-abeb-30d7674235cb)
+
+
+  Dat heb ik gedaan met deze code: 
+
+
 </details>
 
 <details close>
