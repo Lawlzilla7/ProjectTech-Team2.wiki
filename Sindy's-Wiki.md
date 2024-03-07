@@ -1,30 +1,98 @@
 # Procesverslag Project Tech
-Markdown is een simpele manier om HTML te schrijven.  
+## CMD 2024, Jaar 2 Blok 4
+
 Markdown cheat cheet: [Hulp bij het schrijven van Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
 
-Nb. De standaardstructuur en de spartaanse opmaak van de README.md zijn helemaal prima. Het gaat om de inhoud van je procesverslag. Besteedt de tijd voor pracht en praal aan je website.
 
-Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard open zetten. Fijn om dat steeds voor de relevante stuk(ken) te doen.
+## Auteur:
+Sindy de Jong
+
+## Datum: 
+2024
 
 
-# Auteur:
-  Sindy de Jong
+***
 
-# Week 3
-Doel: 
+
+# Week 1
 
 <details close>
-  <summary> ### Database verbinden </summary>
+  <summary> Doelen </summary>
 
-  ### Je opdracht:
+- Les 1.1 [WG] JavaScript herhalen
+  - Variabelen
+  - Datatypen
+  - Logica
+  - Arrays
+
+- Les 1.2 [WG] Git & GitHub basics leren
+  - Github bestand opzetten en gezamelijke repository aanmaken. Hierin een master branch en side branches.
+
+- Les 1.3 [WG] JavaScript herhaling
+  - Functies (parameters, return, arrow functies)
+  - Objecten (dot & bracket notatie)
+  - Loops
+  - import and export
+
+- Les 1.4 [WG] Uitleg over JSON krijgen
+  - JSON-notatie & -bestanden
+  - Fetch Web API & lokaal JSON bestand
+  - Promise afhandelen met .then()
+  - Fetch in Async functie met await
+
+</details>
+
+***
+
+# Week 2
+
+<details close>
+  <summary> Doelen </summary>
+
+- Les 2.1 [WG] Backend basis
+  - Http request & response
+  - Command line
+  - NodeJS & NPM
+  - Node modules
+  - Data API
+
+- Les 2.2 [WG] Frontend basis
+  - API basics, empty & loading state
+  - Keuze voor specialisatie maken (docenten inventariseren)
+
+- Les 2.3 [WG] Concept eindopdracht & Verdieping Frontend
+  - Verdieping frontend: Lijstjes (ListJS)
+  - Backenders richten de eerste versie van hun backend in
+
+- Les 2.4 [WG] Concept eindopdracht & Verdieping Backend 
+  - Verdieping kiezen en Teams indeling
+  - Backend verdieping: Routes, static, templates
+  - Frontenders gaan eerste opzet voor hun component maken
+
+</details>
+
+- Team gevormd: Team 2 (met Esmé, Yani, Furkan en Kenza)
+- Specialisatie gekozen: Backend
+
+***
+
+# Week 3
+
+Doelen:
+
+<details close>
+  <summary> Database verbinden </summary>
+
+  ### Database verbinden:
   link naar de website die je gaat namaken óf de naam/omschrijving van je eigen ontwerp
 
   ### Error uri met .env
   hier de naam van de pagina  
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="omschrijving van de pagina">
+
  
 </details>
 
+***
 
 # Week 4
 Doel: 
@@ -32,7 +100,7 @@ Doel:
 <details close>
   <summary> Data opslaan in database MongoDB </summary>
 
-  ### Je opdracht:
+  ### Data opslaan in database MongoDB:
   link naar de website die je gaat namaken óf de naam/omschrijving van je eigen ontwerp
 
   #### Error uri met .env
@@ -41,31 +109,16 @@ Doel:
  
 </details>
 
+***
+
+# Week 4
+Doel: 
 
 
-
-## Je website
-
-<details open>
-  <summary>uitwerken voor kick-off werkgroep</summary>
-
-  ### Je opdracht:
-  link naar de website die je gaat namaken óf de naam/omschrijving van je eigen ontwerp
-
-  #### Screenshot(s) van de eerste pagina (small screen): 
-  hier de naam van de pagina  
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="omschrijving van de pagina">
-
-  #### Screenshot(s) van de tweede pagina (small screen):
-  hier de naam van de pagina  
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="omschrijving van de pagina">
- 
-</details>
+***
 
 
-
-
-## Bronnenlijst
+# Bronnenlijst
 
 <details open>
   <summary>continu bijhouden terwijl je werkt</summary>
