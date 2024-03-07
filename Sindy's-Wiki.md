@@ -95,11 +95,11 @@ Doelen:
   ### Database verbinden:
   link naar de website die je gaat namaken óf de naam/omschrijving van je eigen ontwerp
 
-  ### Error uri met .env
+  #### Error uri met .env
   Ik had 
 <img width="1224" alt="uri_error1" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/54a1b6fb-ce40-436c-9871-8242940a5ac6">
 
- ### Oplossing error
+ #### Oplossing error
 deded
 
 </details>
@@ -138,7 +138,7 @@ Doelen:
 
 ***
 
-# Week 4
+# Week 5
 Doel: 
 
 
