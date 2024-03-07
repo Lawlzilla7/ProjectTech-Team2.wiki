@@ -13,8 +13,6 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
 # Week 3
 Doel: 
 
-## Taken
-
 <details close>
   <summary> Database verbinden </summary>
 
