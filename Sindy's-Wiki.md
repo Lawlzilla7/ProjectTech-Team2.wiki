@@ -3,7 +3,8 @@
 CMD 2024, Jaar 2 Blok 4
 
 Auteur: Sindy de Jong (500895558)
-Link naar mijn github: 
+
+Link: [Mijn branch binnen het GitHub project](https://github.com/Lawlzilla7/ProjectTech-Team2/tree/Sindy)
 
 Datum: 2024
 
@@ -78,11 +79,11 @@ Markdown cheat cheet: [Hulp bij het schrijven van Markdown](https://github.com/a
 
 Doelen:
 
-<details open>
+<details close>
   <summary> Formulier "add movie" aanmaken </summary>
 
   ### Formulier aanmaken:
-  Ik heb de voorbeeld html en css code voor een formulier gebruikt van de [voorbeeld code op DLO](https://scrimba.com/scrim/co3f042a6a22d4846e9104959).
+  Ik heb de voorbeeld html en css code voor een formulier gebruikt van de [voorbeeld code op de project tech GitHub](https://scrimba.com/scrim/co3f042a6a22d4846e9104959).
 
 Het ingevulde formulier ziet er zo uit:
 
@@ -103,14 +104,21 @@ Het ingevulde formulier ziet er zo uit:
   <summary> Database verbinden </summary>
 
   ### Database verbinden:
-  Ik heb mijn eigen database aangemaakt 
+  Ik heb mijn eigen database aangemaakt via MongoDB. Hierbij werkte het verbinden met de database als ik mijn hele uri neerzetten, dus inclusies wachtwoord dat voor iedereen zichtbaar was. 
 
-  #### Error uri met .env
-  Ik had 
+  ### Error 1: uri pakt mijn .env niet
+  Toen ik probeerde te verbinden via de uri waarmee hij de inlogdata uit het .env bestand haald, kreeg ik een error. 
 <img width="1224" alt="uri_error1" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/54a1b6fb-ce40-436c-9871-8242940a5ac6">
 
- #### Oplossing error
-deded
+ ### Oplossing error 1:
+In mijn uri verwijs in naar het wachtwoord met DB_password en in mijn .env bestand met DB_pass. Dus ik moest simpelweg zorgen dat die namen gelijk waren en toen was de uri wel correct. Toen kreeg ik een andere error. 
+
+  ### Error 2: poort 8000 is already in use
+
+<img width="841" alt="uri_error11" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/dbe52e19-f10a-4a88-8c38-8850f9543599">
+
+ ### Oplossing error 2:
+Blijkbaar was het probleem dat ik 2x app.listen(8000) had staan in mijn server. Een helemaal bovenaan en een helemaal onderaan. Vandaar de error met "address already in use :::8000. 
 
 </details>
 
@@ -124,11 +132,15 @@ Doelen:
   <summary> Data opslaan in database MongoDB </summary>
 
   ### Data uit formulier opslaan in database MongoDB:
-  link naar de website die je gaat namaken óf de naam/omschrijving van je eigen ontwerp
+  Ik heb hiervoor gekeken naar de voorbeeldcode die op de project tech Github stond om data over een bepaalde film op te halen uit de database en te laten zien in de terminal. Dat is deze code:
 
-  #### Error uri met .env
-  hier de naam van de pagina  
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="omschrijving van de pagina">
+<img width="504" alt="mflixdataophalen" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/4d9395cd-5648-48bc-a704-ee06d88c942c">
+
+Deze code heb ik vervolgens aangepast door er .insertOne van te maken. Ook heb ik de code om het antwoord van een formulier weer te geven op een pagina eraan toegevoegd. Hierdoor wordt er na het verzenden van een formulier een overzicht van de antwoorden weergeven op een pagina en wordt het toegevoegd aan de database. 
+De code ziet er dan zo uit:
+ 
+<img width="451" alt="addmovie2" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/e765406d-14bd-47c5-bfad-9e940fd6097e">
+
 </details>
 
 <details close>
@@ -141,7 +153,7 @@ Doelen:
   hier de naam van de pagina  
   <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="omschrijving van de pagina">
 
-  ### Inloggen met gegeven uit de database:
+  ### Inloggen met gegevens uit de database:
   link naar de website die je gaat namaken óf de naam/omschrijving van je eigen ontwerp
 
 </details>
@@ -149,8 +161,10 @@ Doelen:
 ***
 
 # Week 5
-Doel: 
-
+Doelen: 
+- Aanmelden en inloggen compleet 
+- Lijst van alle toegevoegde films laten zien op pagina (handig voor favorieten feature later)
+- Item verwijderen uit database 
 
 ***
 
