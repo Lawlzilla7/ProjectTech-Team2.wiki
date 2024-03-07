@@ -8,7 +8,7 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
 
 
 
-## Wat moet er in een ReadMe
+# Wat moet er in een ReadMe
 
 - Titel van project
   - de
