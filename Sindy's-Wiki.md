@@ -7,25 +7,17 @@ Nb. De standaardstructuur en de spartaanse opmaak van de README.md zijn helemaal
 Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard open zetten. Fijn om dat steeds voor de relevante stuk(ken) te doen.
 
 
+# Auteur:
+  Sindy de Jong
 
-# Wat moet er in een ReadMe
+# Week 3
+Doel: 
 
-- Titel van project
-  - de
-- TOC
-- Samenvatting van project
-- Handleiding  opzetten
-- Libraries
-- Contributors
-- Versie
-- License
+##
 
-## License
-  https://choosealicense.com/ 
+# Week 4
 
-
-  ### Auteur:
-  Sanne 't Hooft (vervangen door jouw naam)
+## 
 
 
 
