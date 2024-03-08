@@ -49,7 +49,16 @@ Ik heb al een kleine basis met Svelte, waardoor ik dit wel snel begreep. Door
 toe te voegen hoef je straks bij eventuele aanpassingen deze alleen maar te doen op de 'head.ejs' in je partials, waardoor je dit dus niet bij 20 pagina's 20x hoeft aan te passen. 
 <details>
 
+## Week 4
+<details>
+<summary>API bouwen</summary>
+Nu ik alle theorie redelijk begrijp ben ik begonnen met het maken van de API. De frontenders zijn al best een eind met het ontwerp. Dat in combinatie met mijn eigen kennis willen verbreden, heb ik ervoor gekozen om de API zelf te bouwen. Hiervoor heb ik in MongoDB een database aangemaakt met verschillende collections. De collections heb ik opgedeeld in de verschillende types, SUV, Hatchback en Comfort. 
+<img width="267" alt="database" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/112951041/895be618-ac9d-44af-b28b-52e113f63345">
+<img width="376" alt="api-suv" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/112951041/0cd21779-1973-41c7-874f-99b8fcff6e66">
 
+Voor elk type wil ik er 18 uitwerken, zodat er in ieder geval meerder opties naar boven komen bij het filteren door een gebruiker.
+
+</details>
 
 
 
