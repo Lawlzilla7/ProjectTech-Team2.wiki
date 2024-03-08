@@ -1,8 +1,17 @@
 # Uitwerking Concept
 
+<details><summary>Het concept</summary>
 ## Gekozen concept
-Welke nieuwe auto ga ik kopen?
+### Welke nieuwe auto ga ik kopen?
+In ons gekozen concept kunnen gebruikers hun droomauto samenstellen. Op basis van een aantal filtermogelijkheden kunnen zij een auto samenstellen zoals zij deze zouden willen. Vervolgens wordt er door de applicatie een aantal auto's aangegeven die voldoen aan de opgegeven auto. Zo kan de gebruiker een auto vinden die te koop staat én die helemaal naar smaak zal zijn.
 
+* Doelgroep - Mensen met een rijbewijs, mensen met weinig kennis van auto's, nieuwe bestuurders.
+* Interacties - Inloggen om verschillende opties op te slaan, filteren op keuzes, auto samenstellen, auto's vergelijken, sorteren, selecteren.
+* Look & Feel - Metallic, strak, snel, donkere kleuren, veel accentkleuren.
+
+</details>
+
+<details><summary>Job Stories</summary>
 ## Job Stories
 * Als mijn auto kapot is, wil ik een nieuwe auto, zodat ik naar mijn werk kan
 * Als ik mijn rijbewijs net heb gehaald, wil ik een auto kopen, zodat ik indruk kan maken op mijn vrienden
@@ -14,12 +23,13 @@ Welke nieuwe auto ga ik kopen?
 * Als ik een nieuwe auto zoek, wil ik favorieten opslaan zodat ik deze kan vergelijken bij de dealer.
 * Als ik een nieuwe auto zoek, wil ik kunnen filteren op prijs zodat ik een keuze kan maken binnen mijn budget.
 * Als ik een nieuwe auto wil kopen, wil ik weten wat anderen vinden van de auto, zodat ik dat mee kan laten wegen in het maken van mijn keuze.
+</details>
 
-## Componenten
-
+<details><summary>Verplichte componenten</summary>
+## Verplichte componenten
 ### Frontend
-* Filteren = auto in elkaar zetten - 
-* Sorteren = op basis van prijs etc. - 
+* Filteren = auto in elkaar zetten
+* Sorteren = op basis van prijs etc. 
 * Animaties bij het laden van de content 
 * Gedetailleerde Micro Interacties (Feedback, Feedforward bij interactie)
 * Je gebruikt twee of meer verschillende User Interface events (drag, drop, swipe, keyboard event, onExit)
@@ -32,4 +42,15 @@ Welke nieuwe auto ga ik kopen?
 * Een template-engine wordt gebruikt om eenvoudige dynamische pagina's te renderen.
 * Gegevens opslaan
 * Basale beveiligingsmaatregelen om ervoor te zorgen dat toegangsinformatie tot de database privé wordt gehouden.
+</details>
 
+<details><summary>Taakverdeling</summary>
+## Frontend
+Yani - Detailpagina. Dit houdt dat Yani de pagina's per auto ontwerpt en uitwerkt. 
+Furkan - Samenstel pagina. Dit is de pagina waarop de carrousels te zien zijn en waarop de gebruiker de auto zelf kan samenstellen.
+Kenza - De resultatenpagina. Het filteren van de verschillende opties (en eventueel de favorieten, afhankelijk van de tijd).
+
+## Backend
+Sindy - Aanmelden en Inloggen. Sindy zorgt ervoor dat er een account aangemaakt kan worden en dat de accounts opgeslagen worden in database en tot slot dat gebruikers kunnen inloggen. Daarnaast gaat ze het favorieten stuk aanpakken waarbij favorieten opgeslagen kunnen worden. 
+Esmé - API. Esmé maakt de API. Daarnaast kijkt ze naar het vertonen van plaatjes en hoe op basis van het filteren van de gebruiker de juiste auto's naar voren zullen komen. 
+</details>
