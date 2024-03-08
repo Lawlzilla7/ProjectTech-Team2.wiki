@@ -92,3 +92,11 @@ Esmé - API. Esmé maakt de API. Daarnaast kijkt ze naar het vertonen van plaatj
 * 'leider' en 'technische leider'
 * Planning - deadlines etc. 
 </details>
+
+<details><summary>Week 2</summary>
+# Github
+* Github kunnen we meer inzetten - bijvoorbeeld door ook de 'projects' functie te gebruiken. In plaats van een losse planning of los trello bord kunnen we dit dus gebruiken om alles centraal te houden.
+* Denk aan de mappenstructuur. De mappenstructuur die Sindy heeft is de juiste.
+* Welke inhoud zetten we waar? Wat gaan/kunnen we al committen naar de master? 
+* Breid de wiki wat uit, er mist nog wat informatie of het staat niet op de juiste plek. Voor nu is het nog overzichtelijk maar omdat het steeds meer wordt, let op dat het nog duidelijk wordt. 
+* Maak codeafspraken zodat je codestandaarden kunt invoegen. Linten en committen naar de main - wie gaat dat doen? is iedereen verantwoordelijk voor het eigen deel of sturen we 1 iemand als 'architect' op. 
