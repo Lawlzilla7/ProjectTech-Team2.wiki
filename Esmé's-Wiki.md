@@ -26,12 +26,15 @@ Daarnaast hebben we eerste opdrachten gemaakt om een asynchrone functie op te ha
 ### Install
 We zijn begonnen met node.js en NVM installeren. Daarna zijn we begonnen met het leren kennen van een API.
 Hierbij hebben we gebruik gemaakt van de Chrome extensie 'tabbed postman'. Met deze extensie ben ik aan de slag gegaan en heb ik een aantal requests gedaan, in dit geval GET en PATCH. Hierbij heb ik de [tutorial](https://www.youtube.com/watch?v=MpDuQBQfJZM) van Ivo gevolgd. 
-![De resultaten van Tabbed Postman!](tech/images-wiki/tabbedpostman.png "Tabbed Postman")
+
+<img width="341" alt="tabbedpostman" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/112951041/5df76cd5-bc7d-453d-b9dd-abbf1e0f697f">
 
 ### Templating Engine
 Ik heb voor het eerst kennis gemaakt met EJS. Hierbij heb ik een aantal routes en views aangemaakt en heb ik de basis gemaakt voor het project.
-![De basis opzet voor dit project](tech/images-wiki/basisopzet.png "Basis project") 
-![Eerste EJS.](tech/images-wiki/aboutejs.png "about page") 
+<img width="385" alt="basisopzet" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/112951041/f3310386-9ac5-400b-8198-96de0fdb98dc">
+<img width="464" alt="aboutejs" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/112951041/38b479ff-a6a7-4e7a-a968-14ed6b99d724">
+
+
 
 Ik heb al een kleine basis met Svelte, waardoor ik dit wel snel begreep. Door 
 <head>
