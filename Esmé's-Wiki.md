@@ -32,7 +32,7 @@ We zijn begonnen met node.js en NVM installeren. Daarna zijn we begonnen met het
 Hierbij hebben we gebruik gemaakt van de Chrome extensie 'tabbed postman'. Met deze extensie ben ik aan de slag gegaan en heb ik een aantal requests gedaan, in dit geval GET en PATCH. Hierbij heb ik de [tutorial](https://www.youtube.com/watch?v=MpDuQBQfJZM) van Ivo gevolgd. 
 
 <img width="341" alt="tabbedpostman" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/112951041/5df76cd5-bc7d-453d-b9dd-abbf1e0f697f">
-<details>
+</details>
 
 <details>
 <summary>Templating Engine</summary>
