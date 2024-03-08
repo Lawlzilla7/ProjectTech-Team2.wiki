@@ -15,7 +15,7 @@ Er zitten een paar verschillen in zoals de knop is net iets kleiner en de tekst 
 ## Code van knop
 Voor de code hiervan check commit 1bcac57
 
-# 8-3-2024
+# 8-3-2024 Week 4
 
 Vandaag begonnen met swiperJS proberen toe te passen aan op onze website voor het samenstellen van de auto waarmee je gebaseerd op die resultaten van het samenstellen suggesties voor autos. 
 
