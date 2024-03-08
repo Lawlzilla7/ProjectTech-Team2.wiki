@@ -20,3 +20,10 @@ Samen met Furkan en Kenza hebben we wat aanpassingen gemaakt in het prototype. F
 
 ![image](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150791730/699823a5-74ef-41fc-98c8-766496681595)
 
+## Figma prototype afgemaakt (4, 5, 7 maart)
+
+Deze week heb ik samen met Kenza het prototype in Figma zo goed als afgemaakt! Er moeten alleen nog kleine aanpassingen worden gemaakt maar voor de rest zouden we Furkan dan nu verder kunnen helpen met het coderen van de pagina’s.
+
+![image](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150791730/87e783a2-d3aa-482f-8550-01d42560d7d6)
+
+
