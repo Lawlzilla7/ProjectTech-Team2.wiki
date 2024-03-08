@@ -15,3 +15,13 @@ Er zitten een paar verschillen in zoals de knop is net iets kleiner en de tekst 
 ## Code van knop
 Voor de code hiervan check commit 1bcac57
 
+# 8-3-2024
+
+Vandaag begonnen met swiperJS proberen toe te passen aan op onze website voor het samenstellen van de auto waarmee je gebaseerd op die resultaten van het samenstellen suggesties voor autos. 
+
+als allereerste heb ik de basis opmaak gemaakt met simpel css en html
+
+![image](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/33451668/5397bb93-97a3-4c98-aa77-c2fba2af3b51)
+
+Daarna heb ik geprobeerd om swiper hierin te implementeren maar dat gaat niet zo soepel omdat het lastiger is meerdere swiper objecten onder elkaar te zetten en het wordt snel verwarrend daardoor.
+
