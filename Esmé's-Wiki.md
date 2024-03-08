@@ -47,7 +47,7 @@ Ik heb al een kleine basis met Svelte, waardoor ik dit wel snel begreep. Door
 </head>
 <body class="container"> 
 toe te voegen hoef je straks bij eventuele aanpassingen deze alleen maar te doen op de 'head.ejs' in je partials, waardoor je dit dus niet bij 20 pagina's 20x hoeft aan te passen. 
-<details>
+</details>
 
 ## Week 4
 <details>
