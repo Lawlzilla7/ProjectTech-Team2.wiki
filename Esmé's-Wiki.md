@@ -1,3 +1,47 @@
 # Specialisatie - Backend
 
 Aangezien alles niet lukte heb ik besloten opnieuw te beginnen en alles rustiger en uitgebreider te doen. Door het te herhalen en rustiger te doen is het uiteindelijk beter gelukt de server te bouwen en ermee te werken. 
+
+## Week 1
+In de eerste week hebben we voornamelijk JavaScript herhaald en opgefrist. Dit ging erg goed en de kennis was er nog wel. 
+Deze week hebben we ook kennis gemaakt met JSON. 
+
+<details>
+JSON wordt vaak gebruikt bij het uitwisselen van gegevens tussen een server en een webapplicatie. API's (Application Programming Interfaces) sturen vaak gegevens terug in JSON-formaat, en ontwikkelaars kunnen deze gegevens eenvoudig omzetten naar JavaScript-objecten.
+
+In JavaScript kan een JSON-string worden omgezet naar een JavaScript-object met `JSON.parse()`. Omgekeerd kan een JavaScript-object worden omgezet naar een JSON-string met `JSON.stringify()`.
+
+// JSON naar JavaScript-object
+const jsonString = '{"naam": "John", "leeftijd": 25}';
+const javascriptObject = JSON.parse(jsonString);
+
+// JavaScript-object naar JSON
+const userObject = { naam: "Alice", leeftijd: 30 };
+const jsonStringFromObject = JSON.stringify(userObject);
+
+Daarnaast hebben we eerste opdrachten gemaakt om een asynchrone functie op te halen met Fetch. 
+</details>
+
+## Week 2
+### Install
+We zijn begonnen met node.js en NVM installeren. Daarna zijn we begonnen met het leren kennen van een API.
+Hierbij hebben we gebruik gemaakt van de Chrome extensie 'tabbed postman'. Met deze extensie ben ik aan de slag gegaan en heb ik een aantal requests gedaan, in dit geval GET en PATCH. Hierbij heb ik de [tutorial](https://www.youtube.com/watch?v=MpDuQBQfJZM) van Ivo gevolgd. 
+![De resultaten van Tabbed Postman!](tech/images-wiki/tabbedpostman.png "Tabbed Postman")
+
+### Templating Engine
+Ik heb voor het eerst kennis gemaakt met EJS. Hierbij heb ik een aantal routes en views aangemaakt en heb ik de basis gemaakt voor het project.
+![De basis opzet voor dit project](tech/images-wiki/basisopzet.png "Basis project") 
+![Eerste EJS.](tech/images-wiki/aboutejs.png "about page") 
+
+Ik heb al een kleine basis met Svelte, waardoor ik dit wel snel begreep. Door 
+<head>
+  <%- include('../partials/head'); %>
+</head>
+<body class="container"> 
+toe te voegen hoef je straks bij eventuele aanpassingen deze alleen maar te doen op de 'head.ejs' in je partials, waardoor je dit dus niet bij 20 pagina's 20x hoeft aan te passen. 
+
+
+
+
+
+
