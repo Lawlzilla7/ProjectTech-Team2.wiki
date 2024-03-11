@@ -198,11 +198,18 @@ Als oplossing hiervoor heb ik een variabele van de addedMovie (titel, plot en de
 </details>
 
 <details close>
-  <summary> Security verbeteren </summary>
+  <summary> XSS: Data Sanitisen </summary>
 
-  ### XSS: Data Sanitisen
+  ### XSS toepassen bij inloggegevens 
 
-  ### BcryptJS: Data encrypten
+</details>
+
+<details close>
+  <summary> BcryptJS: Data encrypten </summary>
+
+  ### Wachtwoord hashen opslaan
+
+ ### Inloggen met wachtwoord dat gehashed is
 
 </details>
 
