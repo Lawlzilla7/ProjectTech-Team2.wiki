@@ -163,9 +163,12 @@ Om te kunnen inloggen met een bestaand account, wordt er gekeken if er in de dat
 </details>
 
 <details close>
-  <summary> Linten </summary>
+  <summary> Linters </summary>
 
-  ### XSS: Data Sanitisen
+  ### ESLint
+Mijn ESLint instellingen:
+
+<img width="549" alt="eslint" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/78837f7e-6e2b-45ee-9d44-ab011af229ed">
 
 </details>
 
