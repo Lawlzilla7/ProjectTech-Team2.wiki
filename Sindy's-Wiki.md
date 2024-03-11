@@ -125,6 +125,7 @@ Blijkbaar was het probleem dat ik 2x app.listen(8000) had staan in mijn server. 
 
 ***
 
+
 # Week 4
 Doelen: 
 
@@ -147,14 +148,30 @@ De code ziet er dan zo uit:
   <summary> Aanmelden en inloggen </summary>
 
   ### Data uit aanmeld formulier opslaan in database MongoDB:
-  link naar de website die je gaat namaken óf de naam/omschrijving van je eigen ontwerp
+
+Hiervoor heb ik dezelfde methode gebruikt als voor het opslaan van een film. Ik heb een neiuwe database aangemaakt genaamd 'gebruikers' met daarin een collectie genaamd 'accounts'. Momenteel bestaat het aanmaken van een account alleen maar uit een gebruikersnaam en wachtwoord. 
+
+<img width="1130" alt="aanmelden" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/55e3cd0c-7db8-4318-a1f7-50eac22bc23c">
+
 
   ### Inloggen met gegevens uit de database:
-  Bla vla..
+
+Om te kunnen inloggen met een bestaand account, wordt er gekeken if er in de database een resultaat te vinden is voor de combinatie van de ingevoerde gebruikersnaam en wachtwoord. Daarna wordt er een if else statement gebruikt om aan te geven of er een resultaat is = ingelofd, of niet = error, niet ingelogd. 
+  
+<img width="1114" alt="inloggen" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/62ec1f4f-756b-46e3-b592-6a0589ac4edd">
 
 </details>
 
+<details close>
+  <summary> Linten </summary>
+
+  ### XSS: Data Sanitisen
+
+</details>
+
+
 ***
+
 
 # Week 5
 
@@ -163,7 +180,17 @@ Doelen:
 <details close>
   <summary> Lijst van alle toegevoegde films laten zien op pagina (handig voor favorieten feature later) </summary>
 
-  ### Data uit formulier opslaan in database MongoDB:
+  ### Movies view: 
+Eerst probeerde ik met res.send een lijst van alle toegevoegde films weer te geven na het verzenden van een film, maar dat lukte niet omdat ik dan html code stopte in de res.send in plaats van javascript. Ivo adviseerde mij om een view aan te maken. 
+
+  ### Error: waarde van laatst toegevoegde film herkent hij niet
+  
+<img width="1019" alt="movielist" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/52ed4c8e-99cc-4088-ac9c-090d3f118ac0">
+
+### Oplossing: 
+Als oplossing hiervoor heb ik een variabele van de addedMovie (titel, plot en description) gemaakt. 
+
+<img width="1163" alt="movielist_fix" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/ba53f75e-7a7e-4567-aa89-da129223783f">
 
 </details>
 
@@ -213,6 +240,33 @@ Doelen:
   ### Data uit formulier opslaan in database MongoDB:
 
 </details>
+
+
+***
+
+# Week 7
+Doelen: 
+
+
+***
+
+
+# Week 8
+Doelen: 
+
+
+***
+
+
+# Week 9
+Doelen: 
+
+
+***
+
+
+# Week 10
+Doelen: 
 
 
 ***
