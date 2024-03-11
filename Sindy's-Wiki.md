@@ -209,7 +209,16 @@ Als oplossing hiervoor heb ik een variabele van de addedMovie (titel, plot en de
 
   ### Wachtwoord hashen opslaan
 
+Om een wachtwoord te hashen heb ik bcrypt.hash gebruikt. De 10 staat voor hoe sterk het wachtwoord gehashed is. 
+
+<img width="493" alt="crypt_signup" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/af974f93-156e-47ef-8596-a98c67b78cb2">
+
  ### Inloggen met wachtwoord dat gehashed is
+
+Toen ik wilde inloggen door mijn wachtwoord in te voeren, lukte dat niet. Toen besefte ik mij dat het wachtwoord dat je invoerd ook gehashed moet worden en dan moet worden vergeleken met het gehashde wachtwoord in de database. Dit heb ik gedaan met bcrypt.compare. 
+
+<img width="552" alt="crypt_inloggen" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/85a77a52-240f-44c5-b408-98a22175be78">
+
 
 </details>
 
