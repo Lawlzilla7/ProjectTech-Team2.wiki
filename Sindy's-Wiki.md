@@ -160,9 +160,60 @@ De code ziet er dan zo uit:
 
 Doelen: 
 
-- Aanmelden en inloggen compleet 
-- Lijst van alle toegevoegde films laten zien op pagina (handig voor favorieten feature later)
-- Item verwijderen uit database 
+<details close>
+  <summary> Lijst van alle toegevoegde films laten zien op pagina (handig voor favorieten feature later) </summary>
+
+  ### Data uit formulier opslaan in database MongoDB:
+
+</details>
+
+<details close>
+  <summary> Security verbeteren </summary>
+
+  ### XSS: Data Sanitisen
+
+  ### BcryptJS: Data encrypten
+
+</details>
+
+<details close>
+  <summary> Inloggegevens wijzigen </summary>
+
+  ### Gebruikersnaam wijzigen
+
+  ### Wachtwoord wijzigen
+
+</details>
+
+
+<details close>
+  <summary> Profielfoto uploaden </summary>
+
+  ### Profielfoto uploaden
+
+</details>
+
+
+***
+
+
+# Week 6
+Doelen: 
+
+<details close>
+  <summary> Item toevoegen aan favorieten </summary>
+
+  ### Data uit formulier opslaan in database MongoDB:
+
+</details>
+
+<details close>
+  <summary> Item verwijderen uit favorieten </summary>
+
+  ### Data uit formulier opslaan in database MongoDB:
+
+</details>
+
 
 ***
 
