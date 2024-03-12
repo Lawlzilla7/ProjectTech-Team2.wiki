@@ -222,11 +222,16 @@ Toen ik wilde inloggen door mijn wachtwoord in te voeren, lukte dat niet. Toen b
 </details>
 
 <details close>
-  <summary> Inlogsessie </summary>
+  <summary> Express sessions </summary>
 
-  ### Express session
+  ### Express session inloggen
+
+ ### Espress session uitloggen
+Verder wil ik dat als er al is ingelogd en je naar "inloggen" gaat, je niet opnieuw het inlogscherm krijgt, maar dat er komt te staan "je bent al ingelogd, wil je uitloggen?". Dit kan met de .destroy functie. Een verdere stap zou zijn dat als je al ingelogd bent, er uitloggen komt te staan in de nav. 
+
 
 </details>
+
 
 <details close>
   <summary> Inloggegevens wijzigen </summary>
