@@ -219,6 +219,12 @@ Toen ik wilde inloggen door mijn wachtwoord in te voeren, lukte dat niet. Toen b
 
 <img width="552" alt="crypt_inloggen" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/85a77a52-240f-44c5-b408-98a22175be78">
 
+</details>
+
+<details close>
+  <summary> Inlogsessie </summary>
+
+  ### Express session
 
 </details>
 
