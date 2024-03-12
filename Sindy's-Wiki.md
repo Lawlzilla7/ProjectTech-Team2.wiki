@@ -241,7 +241,7 @@ Toen ik wilde inloggen door mijn wachtwoord in te voeren, lukte dat niet. Toen b
 <details close>
   <summary> Profielfoto uploaden </summary>
 
-  ### Profielfoto uploaden
+  ### Multer
 
 </details>
 
@@ -253,18 +253,14 @@ Toen ik wilde inloggen door mijn wachtwoord in te voeren, lukte dat niet. Toen b
 Doelen: 
 
 <details close>
-  <summary> Item toevoegen aan favorieten </summary>
+  <summary> Favorieten </summary>
 
-  ### Data uit formulier opslaan in database MongoDB:
+  ### Item toevoegen aan favorieten:
 
-</details>
-
-<details close>
-  <summary> Item verwijderen uit favorieten </summary>
-
-  ### Data uit formulier opslaan in database MongoDB:
+ ### Item verwijderen uit favorieten
 
 </details>
+
 
 
 ***
