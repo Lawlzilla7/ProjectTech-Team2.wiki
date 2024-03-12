@@ -183,7 +183,7 @@ Doelen:
 <details close>
   <summary> Lijst van alle toegevoegde films laten zien op pagina (handig voor favorieten feature later) </summary>
 
-  ### Movies view: 
+  ### Movies list met .toArray 
 Eerst probeerde ik met res.send een lijst van alle toegevoegde films weer te geven na het verzenden van een film, maar dat lukte niet omdat ik dan html code stopte in de res.send in plaats van javascript. Ivo adviseerde mij om een view aan te maken. 
 
   ### Error: waarde van laatst toegevoegde film herkent hij niet
