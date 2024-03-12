@@ -1,6 +1,6 @@
 # Procesverslag Project Tech Sindy
 
-CMD 2024, Jaar 2 Blok 4
+CMD 2024, Jaar 2 Blok 3
 
 Auteur: Sindy de Jong (500895558)
 
