@@ -221,7 +221,7 @@ Toen ik wilde inloggen door mijn wachtwoord in te voeren, lukte dat niet. Toen b
 
 </details>
 
-<details open>
+<details close>
   <summary> Express sessions </summary>
 
   ### Express session inloggen
