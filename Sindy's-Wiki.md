@@ -221,14 +221,28 @@ Toen ik wilde inloggen door mijn wachtwoord in te voeren, lukte dat niet. Toen b
 
 </details>
 
-<details close>
+<details open>
   <summary> Express sessions </summary>
 
   ### Express session inloggen
 
+Bij het inloggen wordt de sessie gekoppeld aan het account dat bij de gebruikte username hoort. 
+
+<img width="575" alt="nainloggennaaraccount" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/2fcdf430-32d8-4748-bf98-45090a97dd76">
+
+Ik heb toegevoegd dat je na het succesvol inloggen meteen naar de "mijn account" pagina wordt gestuurd. 
+
+<img width="1063" alt="mijnaccount" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/cd9e99ba-7756-4811-9323-1deb3e72842d">
+
+
  ### Espress session uitloggen
 Verder wil ik dat als er al is ingelogd en je naar "inloggen" gaat, je niet opnieuw het inlogscherm krijgt, maar dat er komt te staan "je bent al ingelogd, wil je uitloggen?". Dit kan met de .destroy functie. Een verdere stap zou zijn dat als je al ingelogd bent, er uitloggen komt te staan in de nav. 
 
+<img width="1253" alt="uitloggencode" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/13f7d479-a018-42fa-93da-092b84bf8bf5">
+
+Ik heb er voor gekozen om nu de uitlogknop op de "mijn account" pagina te stoppen. 
+
+![uitloggenhtml](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/0d89af71-42c4-40ac-8f08-a26afc0fd813)
 
 </details>
 
@@ -243,10 +257,19 @@ Verder wil ik dat als er al is ingelogd en je naar "inloggen" gaat, je niet opni
 </details>
 
 
-<details close>
+<details open>
   <summary> Profielfoto uploaden </summary>
 
   ### Multer
+
+  ### Error1: de filename wordt niet herkend. 
+Er komt "null" te staan als waarde in de database. 
+
+![avatar_error_db](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/c081bb00-e81e-44f0-9ff7-e82fbaf42f68)
+
+
+Via nodejs.org hbe ik meer informatie opgezocht over de path module. 
+[https://nodejs.org/api/path.html](https://nodejs.org/api/path.html)
 
 </details>
 
