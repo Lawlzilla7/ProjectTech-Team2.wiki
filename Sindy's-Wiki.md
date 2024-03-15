@@ -267,9 +267,10 @@ Er komt "null" te staan als waarde in de database.
 
 ![avatar_error_db](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/c081bb00-e81e-44f0-9ff7-e82fbaf42f68)
 
-
 Via nodejs.org hbe ik meer informatie opgezocht over de path module. 
 [https://nodejs.org/api/path.html](https://nodejs.org/api/path.html)
+
+  ### Oplossing error 1
 
 </details>
 
