@@ -247,20 +247,10 @@ Ik heb er voor gekozen om nu de uitlogknop op de "mijn account" pagina te stoppe
 </details>
 
 
-<details close>
-  <summary> Inloggegevens wijzigen </summary>
-
-  ### Gebruikersnaam wijzigen
-
-  ### Wachtwoord wijzigen
-
-</details>
-
-
 <details open>
   <summary> Profielfoto uploaden </summary>
 
-  ### Multer
+  ### File uploaden met Multer
 
   ### Error 1: de filename wordt niet herkend
 Er komt "null" te staan als waarde in de database. 
@@ -279,7 +269,25 @@ Via nodejs.org hbe ik meer informatie opgezocht over de path module.
 
 
 # Week 6
+
 Doelen: 
+
+- Vragen: 
+  - Multer error
+  - heb ik xss goed toegepast
+- Doen:
+  - SLUG
+
+
+<details close>
+  <summary> Inloggegevens wijzigen </summary>
+
+  ### Gebruikersnaam wijzigen
+
+  ### Wachtwoord wijzigen
+
+</details>
+
 
 <details close>
   <summary> Favorieten </summary>
@@ -297,6 +305,10 @@ Doelen:
 # Week 7
 Doelen: 
 
+- Eerste frontend html code omzetten in .ejs structuur
+- Filteren en sorteren van api data met knoppen 
+- Auto API kunnen koppelen aan gebruikers data --> gefavoriete auto komt bij gebruiker te staan --> handig voor favorieten functie. 
+- Extra API met autodealers?
 
 ***
 
