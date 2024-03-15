@@ -82,14 +82,14 @@ Doelen:
 <details close>
   <summary> Formulier "add movie" aanmaken </summary>
 
-  ### Formulier aanmaken:
+  ### Formulier aanmaken
   Ik heb de voorbeeld html en css code voor een formulier gebruikt van de [voorbeeld code op de project tech GitHub](https://scrimba.com/scrim/co3f042a6a22d4846e9104959).
 
 Het ingevulde formulier ziet er zo uit:
 
 ![form1](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/05882b09-ae13-47a0-91b7-b4ec78470f49)
 
-  ### Data uit formulier weergeven:
+  ### Data uit formulier weergeven
   De ingevoerde data uit het formulier wordt na het versturen weergeven op een pagina:
 
 ![addedmovie1](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/a28c9626-03b9-42ee-9d1f-8e970312d7e3)
@@ -103,21 +103,21 @@ Het ingevulde formulier ziet er zo uit:
 <details close>
   <summary> Database verbinden </summary>
 
-  ### Database verbinden:
+  ### Database verbinden
   Ik heb mijn eigen database aangemaakt via MongoDB. Hierbij werkte het verbinden met de database als ik mijn hele uri neerzetten, dus inclusies wachtwoord dat voor iedereen zichtbaar was. 
 
   ### Error 1: uri pakt mijn .env niet
   Toen ik probeerde te verbinden via de uri waarmee hij de inlogdata uit het .env bestand haald, kreeg ik een error. 
 <img width="1224" alt="uri_error1" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/54a1b6fb-ce40-436c-9871-8242940a5ac6">
 
- ### Oplossing error 1:
+ ### Oplossing error 1
 In mijn uri verwijs in naar het wachtwoord met DB_password en in mijn .env bestand met DB_pass. Dus ik moest simpelweg zorgen dat die namen gelijk waren en toen was de uri wel correct. Toen kreeg ik een andere error. 
 
   ### Error 2: poort 8000 is already in use
 
 <img width="841" alt="uri_error11" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/dbe52e19-f10a-4a88-8c38-8850f9543599">
 
- ### Oplossing error 2:
+ ### Oplossing error 2
 Blijkbaar was het probleem dat ik 2x app.listen(8000) had staan in mijn server. Een helemaal bovenaan en een helemaal onderaan. Vandaar de error met "address already in use :::8000. 
 
 </details>
@@ -147,14 +147,14 @@ De code ziet er dan zo uit:
 <details close>
   <summary> Aanmelden en inloggen </summary>
 
-  ### Data uit aanmeld formulier opslaan in database MongoDB:
+  ### Data uit aanmeld formulier opslaan in database MongoDB
 
 Hiervoor heb ik dezelfde methode gebruikt als voor het opslaan van een film. Ik heb een neiuwe database aangemaakt genaamd 'gebruikers' met daarin een collectie genaamd 'accounts'. Momenteel bestaat het aanmaken van een account alleen maar uit een gebruikersnaam en wachtwoord. 
 
 <img width="1130" alt="aanmelden" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/55e3cd0c-7db8-4318-a1f7-50eac22bc23c">
 
 
-  ### Inloggen met gegevens uit de database:
+  ### Inloggen met gegevens uit de database
 
 Om te kunnen inloggen met een bestaand account, wordt er gekeken if er in de database een resultaat te vinden is voor de combinatie van de ingevoerde gebruikersnaam en wachtwoord. Daarna wordt er een if else statement gebruikt om aan te geven of er een resultaat is = ingelofd, of niet = error, niet ingelogd. 
   
@@ -186,11 +186,11 @@ Doelen:
   ### Movies list met .toArray 
 Eerst probeerde ik met res.send een lijst van alle toegevoegde films weer te geven na het verzenden van een film, maar dat lukte niet omdat ik dan html code stopte in de res.send in plaats van javascript. Ivo adviseerde mij om een view aan te maken. 
 
-  ### Error: waarde van laatst toegevoegde film herkent hij niet
+  ### Error 1: waarde van laatst toegevoegde film herkent hij niet
   
 <img width="1019" alt="movielist" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/52ed4c8e-99cc-4088-ac9c-090d3f118ac0">
 
-### Oplossing: 
+### Oplossing error 1
 Als oplossing hiervoor heb ik een variabele van de addedMovie (titel, plot en description) gemaakt. 
 
 <img width="1163" alt="movielist_fix" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/ba53f75e-7a7e-4567-aa89-da129223783f">
@@ -262,7 +262,7 @@ Ik heb er voor gekozen om nu de uitlogknop op de "mijn account" pagina te stoppe
 
   ### Multer
 
-  ### Error1: de filename wordt niet herkend. 
+  ### Error 1: de filename wordt niet herkend
 Er komt "null" te staan als waarde in de database. 
 
 ![avatar_error_db](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/c081bb00-e81e-44f0-9ff7-e82fbaf42f68)
@@ -283,7 +283,7 @@ Doelen:
 <details close>
   <summary> Favorieten </summary>
 
-  ### Item toevoegen aan favorieten:
+  ### Item toevoegen aan favorieten
 
  ### Item verwijderen uit favorieten
 
