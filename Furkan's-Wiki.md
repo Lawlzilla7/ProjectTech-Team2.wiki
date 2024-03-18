@@ -88,7 +88,7 @@ const ChangeBody = (BodyWaarde) => {
 
 Met deze functie wordt de afbeelding veranderd aan de bovenkant
 
-Die waarde wordt later doorgestuurd met deze functie:
+Die waarde wordt later doorgestuurd met deze functie nadat je op de opslaan knop drukt:
 
 ```jsx
 const SendBuildData = () => {
