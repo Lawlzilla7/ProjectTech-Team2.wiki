@@ -100,4 +100,5 @@ const SendBuildData = () => {
 ```
 
 ![image](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/33451668/810181dd-ff51-418f-aca8-b8732b5b9095)
+
 Dit is hoe de pagina er nu uit ziet enige wat er nog bij moet komen zijn de definitieve afbeeldingen voor de verschillende onderdelen en kleuren
