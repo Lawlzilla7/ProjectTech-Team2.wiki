@@ -247,24 +247,6 @@ Ik heb er voor gekozen om nu de uitlogknop op de "mijn account" pagina te stoppe
 </details>
 
 
-<details open>
-  <summary> Profielfoto uploaden </summary>
-
-  ### File uploaden met Multer
-
-  ### Error 1: de filename wordt niet herkend
-Er komt "null" te staan als waarde in de database. 
-
-![avatar_error_db](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/c081bb00-e81e-44f0-9ff7-e82fbaf42f68)
-
-Via nodejs.org hbe ik meer informatie opgezocht over de path module. 
-[https://nodejs.org/api/path.html](https://nodejs.org/api/path.html)
-
-  ### Oplossing error 1
-
-</details>
-
-
 ***
 
 
@@ -277,6 +259,49 @@ Doelen:
   - heb ik xss goed toegepast
 - Doen:
   - SLUG
+
+<details close>
+  <summary> Profielfoto uploaden </summary>
+
+  ### File uploaden met Multer
+
+Via "Mijn account" kun je een profielfoto uploaden:
+
+![uitloggenhtml](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/5f9ac161-1a39-40b1-ae77-ae9d77722039)
+
+  ### Error 1: de filename wordt niet herkend
+Ik had alleen req.file.avatar gebruikt maar dan komt er "null" te staan als waarde in de database. 
+
+![avatar_error_db](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/c081bb00-e81e-44f0-9ff7-e82fbaf42f68)
+
+Na gegoogled te hebben kwam ik erachter dat er een path module is die het hele pad ophaalt. Via nodejs.org heb ik meer informatie opgezocht over de path module. [nodejs.org/api/path](https://nodejs.org/api/path.html)
+
+  ### Oplossing error 1
+Ik heb de path module gebruikt en nu komt wel het hele pad als waarde in de database.
+
+### Error 2: onjuiste url
+
+<img width="485" alt="patherror" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/b7f5eb0b-10d7-453d-8cf7-3e3c9213523d">
+
+In de source moet /static/weg worden gelaten. Dit kan worden gedaan met .replace ([Mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/replace), hiermee vervang ik het /static/ gedeelte met leegte. 
+
+### Oplossing error 2
+ 
+Dit is dan de code voor het hele pad wat in de img src moet staan in de html:
+
+<img width="516" alt="path_clean" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/8052c67b-010e-47c1-ab2a-6ef008ee6c49">
+
+### Error 3: res.send status
+
+<img width="858" alt="avatar_send_error" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/cca2ac80-2d15-4574-aea6-9c6bce77e375">
+
+### Oplossing error 3
+
+Ik heb er dit van gemaakt en nu werkt het:
+res.send(`Avatar succesvol toegevoegd.`);
+Ik denk dat het probleem de ' haakjes waren en dat het dus geen backticks waren. 
+
+</details>
 
 
 <details close>
