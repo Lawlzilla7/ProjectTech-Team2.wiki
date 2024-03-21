@@ -36,15 +36,15 @@ Ik heb deze week helaas amper kunnen werken aangezien ik ziek was geworden… Ik
 
 Voelde mij vandaag nog steeds niet helemaal beter maar ben wel gelijk aan de slag gegaan met het maken van de login pagina. Na een tijdje hieraan te hebben geploeterd is hij af!
 
-![Screenshot 2024-03-19 at 16.22.00.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/9f36eadd-be0a-40f1-abd6-18fc213c88d4/c4569964-415c-48a6-b257-d6f0ff839f22/Screenshot_2024-03-19_at_16.22.00.png)
+![image](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150791730/5a1fa639-7efa-4177-9d70-0f8173d37c81)
 
 ## Wachtwoord vergeten + Account aanmaak pagina’s (19 maart)
 
 Vandaag bezig geweest met het afmaken van de inlog pagina door middel van de wachtwoord vergeten en account aanmaak pagina’s te maken. Dit was een stuk makkelijker om te maken aangezien ik een vanaf de inlog pagina verder kon bouwen.
 
-![Screenshot 2024-03-19 at 16.25.02.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/9f36eadd-be0a-40f1-abd6-18fc213c88d4/4c45e4ad-afbb-4128-8b04-cdfd70c8845a/Screenshot_2024-03-19_at_16.25.02.png)
+![image](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150791730/59ff863a-9e1e-4562-8552-6a175f1fc701)
 
-![Screenshot 2024-03-19 at 16.25.32.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/9f36eadd-be0a-40f1-abd6-18fc213c88d4/a85c903c-ee6d-4c86-b495-8a91f7d4fb29/Screenshot_2024-03-19_at_16.25.32.png)
+![image](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150791730/79ac11a6-0b4d-49b4-8743-c5b0e9cb55c2)
 
 ## Verdeling van het komende werk + eerste merge (21 maart)
 
