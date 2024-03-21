@@ -24,7 +24,11 @@ Samen met Furkan en Kenza hebben we wat aanpassingen gemaakt in het prototype. F
 
 Deze week heb ik samen met Kenza het prototype in Figma zo goed als afgemaakt! Er moeten alleen nog kleine aanpassingen worden gemaakt maar voor de rest zouden we Furkan dan nu verder kunnen helpen met het coderen van de pagina’s.
 
-![image](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150791730/87e783a2-d3aa-482f-8550-01d42560d7d6)
+[![image](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150791730/87e783a2-d3aa-482f-8550-01d42560d7d6)](blob:https://web.whatsapp.com/c2c91590-c0e0-4c32-875f-a3b230756f4d)
+
+## Begin van detail pagina, ziek geweest… (10-15 maart)
+
+Ik heb deze week helaas amper kunnen werken aangezien ik ziek was geworden… Ik heb een klein begin van de detailpagina kunnen maken maar voor de rest weinig kunnen doen. Hieronder plaatje van de detail pagina in een van de eerste staten.
 
 ## Inlog pagina (18 maart)
 
