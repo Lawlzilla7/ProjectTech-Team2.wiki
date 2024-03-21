@@ -30,6 +30,8 @@ Deze week heb ik samen met Kenza het prototype in Figma zo goed als afgemaakt! E
 
 Ik heb deze week helaas amper kunnen werken aangezien ik ziek was geworden… Ik heb een klein begin van de detailpagina kunnen maken maar voor de rest weinig kunnen doen. Hieronder plaatje van de detail pagina in een van de eerste staten.
 
+![image](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150791730/83750e06-2538-41c7-9c8a-d40139ead5b4)
+
 ## Inlog pagina (18 maart)
 
 Voelde mij vandaag nog steeds niet helemaal beter maar ben wel gelijk aan de slag gegaan met het maken van de login pagina. Na een tijdje hieraan te hebben geploeterd is hij af!
