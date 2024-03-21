@@ -26,4 +26,24 @@ Deze week heb ik samen met Kenza het prototype in Figma zo goed als afgemaakt! E
 
 ![image](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150791730/87e783a2-d3aa-482f-8550-01d42560d7d6)
 
+## Inlog pagina (18 maart)
+
+Voelde mij vandaag nog steeds niet helemaal beter maar ben wel gelijk aan de slag gegaan met het maken van de login pagina. Na een tijdje hieraan te hebben geploeterd is hij af!
+
+![Screenshot 2024-03-19 at 16.22.00.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/9f36eadd-be0a-40f1-abd6-18fc213c88d4/c4569964-415c-48a6-b257-d6f0ff839f22/Screenshot_2024-03-19_at_16.22.00.png)
+
+## Wachtwoord vergeten + Account aanmaak pagina’s (19 maart)
+
+Vandaag bezig geweest met het afmaken van de inlog pagina door middel van de wachtwoord vergeten en account aanmaak pagina’s te maken. Dit was een stuk makkelijker om te maken aangezien ik een vanaf de inlog pagina verder kon bouwen.
+
+![Screenshot 2024-03-19 at 16.25.02.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/9f36eadd-be0a-40f1-abd6-18fc213c88d4/4c45e4ad-afbb-4128-8b04-cdfd70c8845a/Screenshot_2024-03-19_at_16.25.02.png)
+
+![Screenshot 2024-03-19 at 16.25.32.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/9f36eadd-be0a-40f1-abd6-18fc213c88d4/a85c903c-ee6d-4c86-b495-8a91f7d4fb29/Screenshot_2024-03-19_at_16.25.32.png)
+
+## Verdeling van het komende werk + eerste merge (21 maart)
+
+Vandaag hebben we met het front end groepje besproken wat de taakverdeling voor de komende tijd wordt. Zo gaat Kenza de detail pagina overnemen van mij, aangezien dit best een grote pagina wordt en we hiermee de taakverdeling eerlijker kunnen verdelen. Furkan neemt de results pagina over van Kenza, deze sluit namelijk beter aan met de carousel pagina die Furkan al af heeft. Tot slot doe ik dan de account pagina + liked pagina.
+
+Ook heeft Furkan alles samen weten te mergen. Hierdoor hebben we eindelijk al het werk op 1 plek.
+
 
