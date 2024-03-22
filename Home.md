@@ -76,7 +76,7 @@ Kenza - De resultatenpagina. Het filteren van de verschillende opties (en eventu
 
 ## Backend
 Sindy - Aanmelden en Inloggen. Sindy zorgt ervoor dat er een account aangemaakt kan worden en dat de accounts opgeslagen worden in database en tot slot dat gebruikers kunnen inloggen. Daarnaast gaat ze het favorieten stuk aanpakken waarbij favorieten opgeslagen kunnen worden. 
-Esmé - API. Esmé maakt de API. Daarnaast kijkt ze naar het vertonen van plaatjes en hoe op basis van het filteren van de gebruiker de juiste auto's naar voren zullen komen. 
+Esmé - API. Esmé maakt de API. Daarnaast kijkt ze naar het vertonen van plaatjes en hoe op basis van het filteren van de gebruiker de juiste auto's naar voren zullen komen. Ook gaat zij aan de slag met het sorteren en het opslaan van favorieten.
 </details>
 
 # Feedback
