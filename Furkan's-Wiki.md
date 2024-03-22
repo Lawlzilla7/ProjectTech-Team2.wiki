@@ -108,6 +108,8 @@ Dit is hoe de pagina er nu uit ziet enige wat er nog bij moet komen zijn de defi
 ## Polish
 
 Vandaag verder gegaan met polishen van de auto bouw pagina heb animaties toegevoegd zoals wanneer je van onderdeel of kleur wisselt
+en ook dat de afbeelding aan de bovenkant verandert het enige wat nu nog moet zijn de juiste afbeeldingen ipv gekleurde vakken.
+
 ![animaties](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/33451668/9e926e3b-8b1c-44eb-bbf4-a464acf4551d)
 ## Taakverdeling in projects
 
