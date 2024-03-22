@@ -57,7 +57,39 @@ Nu ik alle theorie redelijk begrijp ben ik begonnen met het maken van de API. De
 <img width="376" alt="api-suv" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/112951041/0cd21779-1973-41c7-874f-99b8fcff6e66">
 
 Voor elk type wil ik er 18 uitwerken, zodat er in ieder geval meerder opties naar boven komen bij het filteren door een gebruiker.
+</details>
 
+<details>
+<summary>API in de database</summary>
+De API is af. Van verschillende auto's (merken) zijn er nu verschillende eigenschappen in de API. Iedere auto heeft 10 specificaties waar straks op gezocht en gefilterd kan worden. Zie het voorbeeld van 1 auto hieronder:
+
+    {
+        "prijs": 30000,
+        "merk": "Citroen",
+        "type": "personenauto",
+        "brandstof": "benzine",
+        "Bouwjaar": 2019,
+        "kilometers": 15000,
+        "kleur": "rood",
+        "carrosserie": "hatchback",
+        "velgen": "sport",
+        "afbeelding":"/citroen-2019-hatchback-rod"
+    },
+
+Hiervan heb ik er dus een aantal uitgewerkt. 
+</details>
+
+<details>
+<summary>Filteren</summary>
+## De basis van het filteren
+
+Voor het filteren heb ik nieuwe code geschreven. 
+In de URL kun je nu filteren. Je kunt dus in de URL nu zoeken naar bepaalde specificaties, de specificaties die je invult geven vervolgens het passende resultaat. Als je onderstaande opbouw gebruikt kun je dus nu verschillende auto's filteren. 
+
+            return { [value]: req.protocol + '://' + req.get('host') + `/api/auto?${req.params.veldnaam}=${value}` }
+
+## Filteren werkend maken
+Om het filteren werkend te maken in onze applicatie is het nu van belang om het filteren te koppelen aan de knoppen die ingedrukt worden door de gebruiker.
 </details>
 
 
