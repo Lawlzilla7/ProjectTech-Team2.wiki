@@ -92,6 +92,11 @@ In de URL kun je nu filteren. Je kunt dus in de URL nu zoeken naar bepaalde spec
 Om het filteren werkend te maken in onze applicatie is het nu van belang om het filteren te koppelen aan de knoppen die ingedrukt worden door de gebruiker.
 </details>
 
+<details>
+<summary>Afbeeldingen</summary>
+Ik heb voor alle auto's een waarde 'afbeelding' aangemaakt en deze een naam gegeven. Nu heb ik allemaal afbeeldingen opgeslagen. Het volgende punt is dus om de afbeelding te laten tonen als je filtert op bepaalde eigenschappen. 
+</details>
+
 
 
 
