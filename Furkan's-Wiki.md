@@ -102,3 +102,20 @@ const SendBuildData = () => {
 ![image](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/33451668/810181dd-ff51-418f-aca8-b8732b5b9095)
 
 Dit is hoe de pagina er nu uit ziet enige wat er nog bij moet komen zijn de definitieve afbeeldingen voor de verschillende onderdelen en kleuren
+
+# Week 6 22-3
+
+## Polish
+
+Vandaag verder gegaan met polishen van de auto bouw pagina heb animaties toegevoegd zoals wanneer je van onderdeel of kleur wisselt
+![animaties](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/33451668/9e926e3b-8b1c-44eb-bbf4-a464acf4551d)
+## Taakverdeling in projects
+
+We zijn ook begonnen met de taakverdeling in GitHub projects
+![image](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/33451668/24011f1d-2544-4d3a-b25c-289d87ceb726)
+
+## Mergen
+
+Deze week hebben wij ook het begin gemaakt met het mergen van de individuele branches in de testing, Ik heb daarbij de merge conflicten opgelost omdat er uiteindelijk best wat conflicten waren omdat wij de front enders nog geen back end bestanden hadden in ons project en er moesten daarom best wat dingen verschuiven.
+![image](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/33451668/c833b84d-f282-4298-a231-e17cf5baf353)
+
