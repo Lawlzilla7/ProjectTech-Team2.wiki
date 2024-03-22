@@ -25,7 +25,7 @@ als allereerste heb ik de basis opmaak gemaakt met simpel css en html
 
 Daarna heb ik geprobeerd om swiper hierin te implementeren maar dat gaat niet zo soepel omdat het lastiger is meerdere swiper objecten onder elkaar te zetten en het wordt snel verwarrend daardoor.
 
-# 15-03-2024
+# Week 5 15-03-2024
 
 Heb deze week de swiper objecten kunnen implementeren dat was best lastig omdat wij meerdere sliders onder elkaar hebben ipv 1 per pagina, De styling hiervan was ook een probleem omdat er heel veel dingen zijn die van elkaar afhangen. 
 
