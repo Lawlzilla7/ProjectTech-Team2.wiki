@@ -258,6 +258,7 @@ Doelen:
   - Multer error
   - heb ik xss goed toegepast
 - Doen:
+  - Eerste frontend html code omgezet in .ejs structuur
   - SLUG
 
 <details close>
@@ -304,12 +305,45 @@ Ik denk dat het probleem de ' haakjes waren en dat het dus geen backticks waren.
 </details>
 
 
+
+***
+
+# Week 7
+Doelen: 
+
+- Filteren en sorteren van api data met knoppen 
+- Auto API kunnen koppelen aan gebruikers data --> gefavoriete auto komt bij gebruiker te staan --> handig voor favorieten functie. 
+- Extra API met autodealers?
+
 <details close>
   <summary> Inloggegevens wijzigen </summary>
 
   ### Gebruikersnaam wijzigen
 
+  ### Error 1: ObjectId 
+
+Ik probeerde te maken dat een gebruiker zijn gebruikersnaam kan wijzigen. Hiervoor heb ik de code over update uit de powerpoint over forms en databases gebruikt, maar ik krijg deze error en ik snapte niet hoezo. Ik heb hulp aan Ivo gevraagd. 
+
+<img width="964" alt="wijzig_gebruikersnaam_error1" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/a3535fd8-27c8-4b62-a06f-d9360d906577">
+
+
+  ### Error 2: new ObjectId
+
+Ivo zei dat ik er )id: new ObjectId(req.body.id) van moest maken. Hier kreeg ik ook een error bij. 
+
+<img width="647" alt="wijzig_gebruikersnaam_error2" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/e1a25c13-dbf8-4e92-9f4f-a87928f488ea">
+
+
+  ### Oplossing errors
+
+Ik mijn code voor het toevoegen en wijzigen van een profielfoto erbij gepakt en deze toegepast bij mijn code. Hierdoor heb ik updateOne({ username: username }, gebruikt in plaats van ObjectId gebruiken. Ook heb ik voor het gemak een constante voor req.body.updatedUsername aangemaakt. Dus nu ziekt hij naar de username van de user waarmee de sessie is gestart en wordt deze username aangepast naar wat er in het form is ingevuld. Vervolgens wordt de gebruiker geredirect naar de inlogpagina waar hij opnieuw kan inloggen. 
+
+<img width="1350" alt="wijzig_gebruikersnaam_fix" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/fcdf7a58-bb7b-408d-8dcf-f8fb95afab21">
+
+
   ### Wachtwoord wijzigen
+
+  ### Email wijzigen
 
 </details>
 
@@ -322,18 +356,6 @@ Ik denk dat het probleem de ' haakjes waren en dat het dus geen backticks waren.
  ### Item verwijderen uit favorieten
 
 </details>
-
-
-
-***
-
-# Week 7
-Doelen: 
-
-- Eerste frontend html code omzetten in .ejs structuur
-- Filteren en sorteren van api data met knoppen 
-- Auto API kunnen koppelen aan gebruikers data --> gefavoriete auto komt bij gebruiker te staan --> handig voor favorieten functie. 
-- Extra API met autodealers?
 
 ***
 
