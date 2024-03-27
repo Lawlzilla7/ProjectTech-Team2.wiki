@@ -316,7 +316,7 @@ Doelen:
 - Extra API met autodealers?
 
 <details close>
-  <summary> Inloggegevens wijzigen </summary>
+  <summary> Gebruikersnaam wijzigen </summary>
 
   ### Gebruikersnaam wijzigen
 
@@ -340,10 +340,35 @@ Ik mijn code voor het toevoegen en wijzigen van een profielfoto erbij gepakt en 
 
 <img width="1350" alt="wijzig_gebruikersnaam_fix" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/fcdf7a58-bb7b-408d-8dcf-f8fb95afab21">
 
+</details>
+
+
+
+<details close>
+  <summary> Wachtwoord wijzigen </summary>
 
   ### Wachtwoord wijzigen
 
+ ### Error 1
+
+</details>
+
+
+<details close>
+  <summary> Email wijzigen </summary>
+
   ### Email wijzigen
+
+ ### Error 1
+
+</details>
+
+<details close>
+  <summary> Account verwijderen </summary>
+
+  ### Account verwijderen
+
+ ### Error 1
 
 </details>
 
