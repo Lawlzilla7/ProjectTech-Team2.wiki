@@ -336,12 +336,11 @@ Ivo zei dat ik er )id: new ObjectId(req.body.id) van moest maken. Hier kreeg ik 
 
   ### Oplossing errors
 
-Ik mijn code voor het toevoegen en wijzigen van een profielfoto erbij gepakt en deze toegepast bij mijn code. Hierdoor heb ik updateOne({ username: username }, gebruikt in plaats van ObjectId gebruiken. Ook heb ik voor het gemak een constante voor req.body.updatedUsername aangemaakt. Dus nu ziekt hij naar de username van de user waarmee de sessie is gestart en wordt deze username aangepast naar wat er in het form is ingevuld. Vervolgens wordt de gebruiker geredirect naar de inlogpagina waar hij opnieuw kan inloggen. 
+Ik mijn code voor het toevoegen en wijzigen van een profielfoto erbij gepakt en deze toegepast bij mijn code. Hierdoor heb ik updateOne({ username: username }, gebruikt in plaats van ObjectId gebruiken. Ook heb ik voor het gemak een constante voor req.body.updatedUsername aangemaakt. Dus nu zoekt hij naar de username van de user waarmee de sessie is gestart en wordt deze username aangepast naar wat er in het form is ingevuld. Vervolgens wordt de gebruiker geredirect naar de inlogpagina waar hij opnieuw kan inloggen. 
 
 <img width="1350" alt="wijzig_gebruikersnaam_fix" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/fcdf7a58-bb7b-408d-8dcf-f8fb95afab21">
 
 </details>
-
 
 
 <details close>
@@ -349,7 +348,18 @@ Ik mijn code voor het toevoegen en wijzigen van een profielfoto erbij gepakt en 
 
   ### Wachtwoord wijzigen
 
- ### Error 1
+ ### Error 1: null
+
+Ik kreeg als nieuwe wachtwoord waarde "null" terug. 
+
+<img width="636" alt="wijzig_wachtwoord_error" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/a14ce9d8-c38c-4ca6-a574-7b5555f83261">
+
+ ### Oplossing error 1
+
+Ik vroeg aan ChatGPT waarom ik als waarde "null" terug kreeg. Ik was vergeten om "err" toe te voegen aan de bcrypt.hash. 
+
+<img width="707" alt="wijzig_wachtwoord_fix" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/05508cdc-7230-4097-be04-27a3e2726e58">
+
 
 </details>
 
@@ -359,7 +369,9 @@ Ik mijn code voor het toevoegen en wijzigen van een profielfoto erbij gepakt en 
 
   ### Email wijzigen
 
- ### Error 1
+Dit is hoe ik het email wijzigen heb gedaan. Hiervoor heb ik de code voor het wijzigen van een gebruikersnaam gebruikt. In plaats van opnieuw moeten inloggen, wordt de gebruiker meteen opnieuw herleidt naar de "my account" pagina waar het nieuwe emailadres meteen zichtbaar is. 
+
+<img width="1163" alt="wijzig_email" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/dd4d717c-9c30-4321-a223-581f585a1a18">
 
 </details>
 
@@ -368,10 +380,26 @@ Ik mijn code voor het toevoegen en wijzigen van een profielfoto erbij gepakt en 
 
   ### Account verwijderen
 
- ### Error 1
+ ### Error 1: sessie error
+
+Het is gelukt om het account uit de database te verwijderen, maar na het verwijderen kreeg ik deze error. Hij wil de pagina "my account" nog laden, omdat de sessie nog steeds bezig is, maar er dus geen gebruiker meer is waarvan hij de data kan ophalen.  
+
+<img width="1037" alt="verwijder_account_error" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/21518c8a-8b1d-40f8-a58d-9d7d0a51f067">
+
+ ### Oplossing error 1
+
+Ik heb dit opgelost door na het verwijderen van het account de sessie te beëindigen. 
+
+<img width="1173" alt="verwijder_account_fix" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/b3428ccf-044d-4871-9c7d-d217683fcf48">
 
 </details>
 
+
+***
+
+
+# Week 8
+Doelen: 
 
 <details close>
   <summary> Favorieten </summary>
@@ -381,13 +409,6 @@ Ik mijn code voor het toevoegen en wijzigen van een profielfoto erbij gepakt en 
  ### Item verwijderen uit favorieten
 
 </details>
-
-***
-
-
-# Week 8
-Doelen: 
-
 
 ***
 
