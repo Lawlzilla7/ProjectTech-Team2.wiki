@@ -116,8 +116,59 @@ Waarbij - betekent dat je aflopend zoekt, en zonder - zoek je op oplopend. Als i
 Ik open de API in Tabbed Postman zodat ik makkelijk mijn resultaat te zien krijg. Ook hier werkt het filteren nog steeds goed. In Tabbed Postman krijg ik geen resultaat te zien als ik sort=prijs doe. 
 <img width="550" alt="Scherm­afbeelding 2024-03-28 om 10 08 05" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/112951041/65f75686-ef0e-432f-b796-7295ea245a4e">
 
-
 </details>
 
+<details>
+<summary>
+Ik wil eerst de volledige lijst naar voren krijgen inclusief afbeeldingen.
+Met deze code:
+<main>
+    <h2> Autos:</h2>
+    <% if(auto[0]){
+        for (auto of auto) { %>
+            <ul> 
+                <li>
+                    <%= auto.merk %> 
+                    <%= auto.afbeelding %>
+                </li>
+            </ul>
+        <% } %>
+               
+    <% } else {%>  
+        <p>No auto found &#128531;</p>
+    <% } %>
+
+</main>
+
+Kreeg ik dit resultaat. Hij pakt dus wel de informatie uit de API maar de afbeelding laadt nog niet. 
+
+<img width="487" alt="Scherm­afbeelding 2024-03-28 om 12 03 04" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/112951041/58c218d8-e0bd-450c-9cd8-8a27b3b2507f">
+
+Toen heb ik de code aangepast naar dit:
+<main>
+    <h2> Autos:</h2>
+    <% if(auto[0]){
+        for (auto of auto) { %>
+            <ul> 
+                <li>
+                    <%= auto.merk %> 
+                    <img src="./images/auto/<%= auto.afbeelding %>">
+                </li>
+                
+            </ul>
+        <% } %>
+               
+    <% } else {%>  
+        <p>No auto found &#128531;</p>
+    <% } %>
+
+</main>
+
+Waarbij ik dit als resultaat kreeg:
+<img width="247" alt="Scherm­afbeelding 2024-03-28 om 11 59 35" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/112951041/7827a74c-e1f2-44aa-a4e2-c41ad5854c63">
+Het lijkt erop dat het pad nog niet helemaal klopt naar de afbeeldingen waardoor ze niet geladen worden. 
+
+</summary>
+</details>
 
 
