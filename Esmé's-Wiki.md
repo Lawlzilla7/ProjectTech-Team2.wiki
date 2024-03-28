@@ -112,6 +112,11 @@ Ik heb hiervoor deze code toegevoegd:
     }
 
 Waarbij - betekent dat je aflopend zoekt, en zonder - zoek je op oplopend. Als ik vervolgens in de zoekbalk (hetzelfde als met filteren) zoek op http://localhost:8000/api/auto?sort=prijs, krijg ik geen resultaten. Dit werkt dus nog niet helemaal. 
+
+Ik open de API in Tabbed Postman zodat ik makkelijk mijn resultaat te zien krijg. Ook hier werkt het filteren nog steeds goed. In Tabbed Postman krijg ik geen resultaat te zien als ik sort=prijs doe. 
+<img width="550" alt="Scherm­afbeelding 2024-03-28 om 10 08 05" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/112951041/65f75686-ef0e-432f-b796-7295ea245a4e">
+
+
 </details>
 
 
