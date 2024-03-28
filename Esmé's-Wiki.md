@@ -119,7 +119,7 @@ Ik open de API in Tabbed Postman zodat ik makkelijk mijn resultaat te zien krijg
 </details>
 
 <details>
-<summary>
+<summary>Volledige lijst API</summary>
 Ik wil eerst de volledige lijst naar voren krijgen inclusief afbeeldingen.
 Met deze code:
 <main>
@@ -145,14 +145,14 @@ Kreeg ik dit resultaat. Hij pakt dus wel de informatie uit de API maar de afbeel
 <img width="487" alt="Scherm­afbeelding 2024-03-28 om 12 03 04" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/112951041/58c218d8-e0bd-450c-9cd8-8a27b3b2507f">
 
 Toen heb ik de code aangepast naar dit:
-<main>
+
     <h2> Autos:</h2>
     <% if(auto[0]){
         for (auto of auto) { %>
             <ul> 
                 <li>
                     <%= auto.merk %> 
-                    <img src="./images/auto/<%= auto.afbeelding %>">
+                    < - img src="./images/auto/<%= auto.afbeelding %>">
                 </li>
                 
             </ul>
@@ -162,13 +162,22 @@ Toen heb ik de code aangepast naar dit:
         <p>No auto found &#128531;</p>
     <% } %>
 
-</main>
-
 Waarbij ik dit als resultaat kreeg:
+
 <img width="247" alt="Scherm­afbeelding 2024-03-28 om 11 59 35" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/112951041/7827a74c-e1f2-44aa-a4e2-c41ad5854c63">
 Het lijkt erop dat het pad nog niet helemaal klopt naar de afbeeldingen waardoor ze niet geladen worden. 
 
-</summary>
+Deze melding is te zien in de terminal waarbij ik er dus achter kwam dat het pad niet leek te kloppen.
+
+<img width="508" alt="Scherm­afbeelding 2024-03-28 om 12 07 27" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/112951041/eccfd280-e03d-475e-ab5d-1a6750b6ca49">
+
+Uiteindelijk bleek dat alle plaatjes opgeslagen waren als .jpeg maar dat niet in de padnaam stond. Stom probleem maar gelukkig wel opgelost nu. Ik krijg nu de namen en de afbeeldingen te zien. Nu moet ik dus nog alle andere eigenschappen toevoegen zodat dit ook te zien is in de resultaten.
+
+<img width="1359" alt="Scherm­afbeelding 2024-03-28 om 14 12 13" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/112951041/0f6ee9d7-8f74-452c-ae4c-f118cd057cd9">
 </details>
 
 
+<details>
+<summary>Samenvoegen met Frontend Furkan</summary>
+
+</details
