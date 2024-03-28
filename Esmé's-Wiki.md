@@ -97,6 +97,22 @@ Om het filteren werkend te maken in onze applicatie is het nu van belang om het 
 Ik heb voor alle auto's een waarde 'afbeelding' aangemaakt en deze een naam gegeven. Nu heb ik allemaal afbeeldingen opgeslagen. Het volgende punt is dus om de afbeelding te laten tonen als je filtert op bepaalde eigenschappen. 
 </details>
 
+## Week 5
+<details>
+<summary>Sorteren</summary>
+Om de filteren heb ik nu alles goed staan. Ik ga nu het sorteren toevoegen. Ik heb code toegevoegd om te sorteren doormiddel van de 'sort' functie van MongoDB. 
+Ik heb hiervoor deze code toegevoegd:
+
+    let sorteren = {};
+    if (req.query.sort) {
+        const sorteerVeld = req.query.sort.startsWith('-') ? req.query.sort.slice(1) : req.query.sort;
+        const sorteerVolgorde = req.query.sort.startsWith('-') ? -1 : 1;
+        sorteren[sorteerVeld] = sorteerVolgorde;
+        delete req.query.sort;
+    }
+
+Waarbij - betekent dat je aflopend zoekt, en zonder - zoek je op oplopend. Als ik vervolgens in de zoekbalk (hetzelfde als met filteren) zoek op http://localhost:8000/api/auto?sort=prijs, krijg ik geen resultaten. Dit werkt dus nog niet helemaal. 
+</details>
 
 
 
