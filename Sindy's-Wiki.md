@@ -83,7 +83,7 @@ Doelen:
   <summary> Formulier "add movie" aanmaken </summary>
 
   ### Formulier aanmaken
-  ##### Competentie: Oriënteren en begrijpen
+  #### Competentie: Oriënteren en begrijpen
 
   Ik heb de voorbeeld html en css code voor een formulier gebruikt van de [voorbeeld code op de project tech GitHub](https://scrimba.com/scrim/co3f042a6a22d4846e9104959).
 
@@ -108,18 +108,18 @@ Het ingevulde formulier ziet er zo uit:
   ### Database verbinden
   Ik heb mijn eigen database aangemaakt via MongoDB. Hierbij werkte het verbinden met de database als ik mijn hele uri neerzetten, dus inclusies wachtwoord dat voor iedereen zichtbaar was. 
 
-  ### Error 1: uri pakt mijn .env niet
+  #### Error 1: uri pakt mijn .env niet
   Toen ik probeerde te verbinden via de uri waarmee hij de inlogdata uit het .env bestand haald, kreeg ik een error. 
 <img width="1224" alt="uri_error1" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/54a1b6fb-ce40-436c-9871-8242940a5ac6">
 
- ### Oplossing error 1
+ #### Oplossing error 1
 In mijn uri verwijs in naar het wachtwoord met DB_password en in mijn .env bestand met DB_pass. Dus ik moest simpelweg zorgen dat die namen gelijk waren en toen was de uri wel correct. Toen kreeg ik een andere error. 
 
-  ### Error 2: poort 8000 is already in use
+  #### Error 2: poort 8000 is already in use
 
 <img width="841" alt="uri_error11" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/dbe52e19-f10a-4a88-8c38-8850f9543599">
 
- ### Oplossing error 2
+ #### Oplossing error 2
 Blijkbaar was het probleem dat ik 2x app.listen(8000) had staan in mijn server. Een helemaal bovenaan en een helemaal onderaan. Vandaar de error met "address already in use :::8000. 
 
 </details>
@@ -188,11 +188,11 @@ Doelen:
   ### Movies list met .toArray 
 Eerst probeerde ik met res.send een lijst van alle toegevoegde films weer te geven na het verzenden van een film, maar dat lukte niet omdat ik dan html code stopte in de res.send in plaats van javascript. Ivo adviseerde mij om een view aan te maken. 
 
-  ### Error 1: waarde van laatst toegevoegde film herkent hij niet
+  #### Error 1: waarde van laatst toegevoegde film herkent hij niet
   
 <img width="1019" alt="movielist" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/52ed4c8e-99cc-4088-ac9c-090d3f118ac0">
 
-### Oplossing error 1
+#### Oplossing error 1
 Als oplossing hiervoor heb ik een variabele van de addedMovie (titel, plot en description) gemaakt. 
 
 <img width="1163" alt="movielist_fix" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/ba53f75e-7a7e-4567-aa89-da129223783f">
@@ -272,33 +272,33 @@ Via "Mijn account" kun je een profielfoto uploaden:
 
 ![uitloggenhtml](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/5f9ac161-1a39-40b1-ae77-ae9d77722039)
 
-  ### Error 1: de filename wordt niet herkend
+  #### Error 1: de filename wordt niet herkend
 Ik had alleen req.file.avatar gebruikt maar dan komt er "null" te staan als waarde in de database. 
 
 ![avatar_error_db](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/c081bb00-e81e-44f0-9ff7-e82fbaf42f68)
 
 Na gegoogled te hebben kwam ik erachter dat er een path module is die het hele pad ophaalt. Via nodejs.org heb ik meer informatie opgezocht over de path module. [nodejs.org/api/path](https://nodejs.org/api/path.html)
 
-  ### Oplossing error 1
+  #### Oplossing error 1
 Ik heb de path module gebruikt en nu komt wel het hele pad als waarde in de database.
 
-### Error 2: onjuiste url
+#### Error 2: onjuiste url
 
 <img width="485" alt="patherror" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/b7f5eb0b-10d7-453d-8cf7-3e3c9213523d">
 
 In de source moet /static/weg worden gelaten. Dit kan worden gedaan met .replace ([Mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/replace), hiermee vervang ik het /static/ gedeelte met leegte. 
 
-### Oplossing error 2
+#### Oplossing error 2
  
 Dit is dan de code voor het hele pad wat in de img src moet staan in de html:
 
 <img width="516" alt="path_clean" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/8052c67b-010e-47c1-ab2a-6ef008ee6c49">
 
-### Error 3: res.send status
+#### Error 3: res.send status
 
 <img width="858" alt="avatar_send_error" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/cca2ac80-2d15-4574-aea6-9c6bce77e375">
 
-### Oplossing error 3
+#### Oplossing error 3
 
 Ik heb er dit van gemaakt en nu werkt het:
 res.send(`Avatar succesvol toegevoegd.`);
@@ -322,21 +322,21 @@ Doelen:
 
   ### Gebruikersnaam wijzigen
 
-  ### Error 1: ObjectId 
+  #### Error 1: ObjectId 
 
 Ik probeerde te maken dat een gebruiker zijn gebruikersnaam kan wijzigen. Hiervoor heb ik de code over update uit de powerpoint over forms en databases gebruikt, maar ik krijg deze error en ik snapte niet hoezo. Ik heb hulp aan Ivo gevraagd. 
 
 <img width="964" alt="wijzig_gebruikersnaam_error1" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/a3535fd8-27c8-4b62-a06f-d9360d906577">
 
 
-  ### Error 2: new ObjectId
+  #### Error 2: new ObjectId
 
 Ivo zei dat ik er _id: new ObjectId(req.body.id) van moest maken. Hier kreeg ik ook een error bij. 
 
 <img width="647" alt="wijzig_gebruikersnaam_error2" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/e1a25c13-dbf8-4e92-9f4f-a87928f488ea">
 
 
-  ### Oplossing errors
+  #### Oplossing errors
 
 Ik mijn code voor het toevoegen en wijzigen van een profielfoto erbij gepakt en deze toegepast bij mijn code. Hierdoor heb ik updateOne({ username: username }, gebruikt in plaats van ObjectId gebruiken. Ook heb ik voor het gemak een constante voor req.body.updatedUsername aangemaakt. Dus nu zoekt hij naar de username van de user waarmee de sessie is gestart en wordt deze username aangepast naar wat er in het form is ingevuld. Vervolgens wordt de gebruiker geredirect naar de inlogpagina waar hij opnieuw kan inloggen. 
 
@@ -350,13 +350,13 @@ Ik mijn code voor het toevoegen en wijzigen van een profielfoto erbij gepakt en 
 
   ### Wachtwoord wijzigen
 
- ### Error 1: null
+ #### Error 1: null
 
 Ik kreeg als nieuwe wachtwoord waarde "null" terug. 
 
 <img width="636" alt="wijzig_wachtwoord_error" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/a14ce9d8-c38c-4ca6-a574-7b5555f83261">
 
- ### Oplossing error 1
+ #### Oplossing error 1
 
 Ik vroeg aan ChatGPT waarom ik als waarde "null" terug kreeg. Ik was vergeten om "err" toe te voegen aan de bcrypt.hash. 
 
@@ -382,13 +382,13 @@ Dit is hoe ik het email wijzigen heb gedaan. Hiervoor heb ik de code voor het wi
 
   ### Account verwijderen
 
- ### Error 1: sessie error
+ #### Error 1: sessie error
 
 Het is gelukt om het account uit de database te verwijderen, maar na het verwijderen kreeg ik deze error. Hij wil de pagina "my account" nog laden, omdat de sessie nog steeds bezig is, maar er dus geen gebruiker meer is waarvan hij de data kan ophalen.  
 
 <img width="1037" alt="verwijder_account_error" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/21518c8a-8b1d-40f8-a58d-9d7d0a51f067">
 
- ### Oplossing error 1
+ #### Oplossing error 1
 
 Ik heb dit opgelost door na het verwijderen van het account de sessie te beëindigen. 
 
