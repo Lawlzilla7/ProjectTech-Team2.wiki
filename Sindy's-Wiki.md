@@ -83,7 +83,7 @@ Doelen:
   <summary> Formulier "add movie" aanmaken </summary>
 
   ### Formulier aanmaken
-  #### Competentie: Oriënteren en begrijpen
+  ##### Competentie: Oriënteren en begrijpen
 
   Ik heb de voorbeeld html en css code voor een formulier gebruikt van de [voorbeeld code op de project tech GitHub](https://scrimba.com/scrim/co3f042a6a22d4846e9104959).
 
