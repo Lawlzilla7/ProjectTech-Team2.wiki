@@ -83,6 +83,8 @@ Doelen:
   <summary> Formulier "add movie" aanmaken </summary>
 
   ### Formulier aanmaken
+  #### Competentie: Oriënteren en begrijpen
+
   Ik heb de voorbeeld html en css code voor een formulier gebruikt van de [voorbeeld code op de project tech GitHub](https://scrimba.com/scrim/co3f042a6a22d4846e9104959).
 
 Het ingevulde formulier ziet er zo uit:
@@ -329,7 +331,7 @@ Ik probeerde te maken dat een gebruiker zijn gebruikersnaam kan wijzigen. Hiervo
 
   ### Error 2: new ObjectId
 
-Ivo zei dat ik er )id: new ObjectId(req.body.id) van moest maken. Hier kreeg ik ook een error bij. 
+Ivo zei dat ik er _id: new ObjectId(req.body.id) van moest maken. Hier kreeg ik ook een error bij. 
 
 <img width="647" alt="wijzig_gebruikersnaam_error2" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/e1a25c13-dbf8-4e92-9f4f-a87928f488ea">
 
