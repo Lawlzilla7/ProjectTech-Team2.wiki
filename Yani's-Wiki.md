@@ -52,4 +52,29 @@ Vandaag hebben we met het front end groepje besproken wat de taakverdeling voor 
 
 Ook heeft Furkan alles samen weten te mergen. Hierdoor hebben we eindelijk al het werk op 1 plek.
 
+## Login pagina + pop ups (26 maart)
+
+Vandaag was ik als eerst begonnen met het fixen van de login pagina, deze had namelijk problemen als .ejs bestand. Daarna ben ik aan de slag gegaan met de “Ingelogd” en “Niet ingelogd” pop ups.
+
+![image](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150791730/9ad3cfc3-67d7-461a-8c8d-2f7f61659d2f)
+
+![image](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150791730/5148ad7a-eb38-4733-9552-3aef508ea943)
+
+## Account pagina (27 maart)
+
+Vandaag heb ik een begin van de account pagina gemaakt. De header werkte om een of andere reden niet dus daar wil ik met de front-enders even naar kijken.
+
+![image](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150791730/40ce110b-8a63-4c7f-a764-0b70d2509da4)
+
+## Nieuwe account pagina + wijzigingspagina’s (29 maart)
+
+Nadat ik de nieuwe account pagina had gemaakt, kreeg ik al gelijk goede feedback van het team. Vanaf toen ben ik de account pagina gaan itereren en kwam hij er zo uit.
+
+![image](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150791730/108b5003-898f-48ce-856c-4e2de529c369)
+
+Daarnaast heb ik voor alle velden een wijzigingsscherm gemaakt met een opslaan knop.
+
+![image](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150791730/e3eb150d-5845-4637-a5bf-95a8bd7cceb0)
+
+
 
