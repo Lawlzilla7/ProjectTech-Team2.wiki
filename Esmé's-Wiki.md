@@ -179,5 +179,71 @@ Uiteindelijk bleek dat alle plaatjes opgeslagen waren als .jpeg maar dat niet in
 
 <details>
 <summary>Samenvoegen met Frontend Furkan</summary>
+Bij het samenvoegen lijkt de CSS niet ingeladen te worden. 
 
+<img width="712" alt="Scherm­afbeelding 2024-03-28 om 16 10 45" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/112951041/f3d67242-b0ae-4f4e-a896-8ba7d2b6c670">
+
+Ik heb wel dezelfde inhoud van de <head> gebruikt als in results.html. Als ik de <link> verander van     <link href="styling/style.css" rel="stylesheet">
+ naar      <link href="styles/style.css" rel="stylesheet">
+werkt het wel en krijg ik de juiste opmaak te zien. Voor deze pagina heb ik (tijdelijk) een nieuwe partial aangemaakt 'header-resultaten.ejs' die ik invoeg door middel van 
+
+header
+    <%- include('../partials/header-resultaten'); %> 
+/header
+
+Het volgende probleem waar ik tegenaan loop is het bereiken van de resultaten pagina. De knop 
+      <button class="OpslaanKnop" onclick="ClickFunction()">Opslaan</button>
+Leidt namelijk nergens heen en ook de functie kan ik niet vinden. 
+
+Ik heb daarom een functie aangemaakt en de button aangepast naar     
+
+<button class="OpslaanKnop" onclick="navigateToResults()">Opslaan</button>
+function navigateToResults() {
+    window.location.href = '/resultaten'; // Navigeer naar de 'results' pagina
+}
 </details
+
+<details>
+<summary>Resultaten laden</summary>
+Op de build pagina kiest de gebruiker verschillende opties, namelijk: velgen, body en kleur. Deze gekozen gegevens moeten worden doorgegeven aan de resultaten pagina om op die manier de juiste zoek resultaten te geven. 
+
+Hiervoor maak ik een asynchrone functie aan in server.js.
+Met Fetch wil ik gegevens van de server ophalen en verzenden. De gegevens worden gehaald uit de API. Eerder had ik door te zoeken in de search bar geregeld dat je de juiste filter resultaten krijgt, bijvoorbeeld door http://localhost:8000/api/auto/?velgen=sport&kleur=blauw&carrosserie=coupe in te voeren. Dus met (fetch(`/api/auto/${window.location.search}`) worden de resultaten waarop de gebruiker geselecteerd heeft opgehaald. window.location is een object dat informatie bevat over de huidige URL van de browser, dus die wordt opgehaald.
+
+Ik heb een foutmelding ingesteld voor als de zoekresultaten niet werken, als het wel werkt worden de resultaten opgehaald uit de Json.         .then(result => {
+            if (!result.ok) {
+                alert('Helaas ging er iets mis bij het ophalen van het resultaat. Probeer het later nogmaals.')
+            } else {
+                return result.json()
+            }
+        })
+
+Nog een foutmelding voor als de zoekresultaten niet kloppen.         if (autos.length === 0) {
+                alert('Er zijn geen auto\'s gevonden die aan je zoekcriteria voldoen. Probeer het met andere zoekcriteria.')
+
+In Furkan zijn HTML wordt de code getoond door middel van een ul met class 'searchResult':
+   
+Dus in mijn functie wil ik de zoekresultaten uit de API sturen naar de li 'searchResult'. 
+                const searchResult = document.querySelector('ul.SearchResultList')
+
+met .createElement maakt de javaScript iedere keer een nieuw list item toe. 
+Vervolgens worden de volgende gegevens weergegeven: brandstof, bouwjaar en km stand van de gekozen opties. 
+                    li.style.backgroundImage = `url(/images/auto/${auto.afbeelding})`
+                    li.appendChild(document.createElement('h3')).textContent = auto.merk
+                    li.appendChild(document.createElement('p')).textContent = `Brandstof: ${auto.brandstof}`
+                    li.appendChild(document.createElement('p')).textContent = `Bouwjaar: ${auto.Bouwjaar}`
+                    li.appendChild(document.createElement('p')).textContent = `KM Stand: ${auto.kilometers}`
+
+</details>
+
+
+<details>
+<summary>Bronnen</summary>
+routing -> https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/routes
+.parse -> https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify
+https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams
+https://developer.mozilla.org/en-US/docs/Web/API/Window/alert
+https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement
+.length -> https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/arguments/length
+</details>
