@@ -204,7 +204,7 @@ function navigateToResults() {
 </details
 
 <details>
-<summary>Resultaten laden</summary>
+<summary> Resultaten laden </summary>
 Op de build pagina kiest de gebruiker verschillende opties, namelijk: velgen, body en kleur. Deze gekozen gegevens moeten worden doorgegeven aan de resultaten pagina om op die manier de juiste zoek resultaten te geven. 
 
 Hiervoor maak ik een asynchrone functie aan in server.js.
