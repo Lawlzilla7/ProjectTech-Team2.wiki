@@ -237,7 +237,7 @@ Ik heb toegevoegd dat je na het succesvol inloggen meteen naar de "mijn account"
 <img width="1063" alt="mijnaccount" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/cd9e99ba-7756-4811-9323-1deb3e72842d">
 
 
- ### Espress session uitloggen
+ ### Express session uitloggen
 Verder wil ik dat als er al is ingelogd en je naar "inloggen" gaat, je niet opnieuw het inlogscherm krijgt, maar dat er komt te staan "je bent al ingelogd, wil je uitloggen?". Dit kan met de .destroy functie. Een verdere stap zou zijn dat als je al ingelogd bent, er uitloggen komt te staan in de nav. 
 
 <img width="1253" alt="uitloggencode" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/13f7d479-a018-42fa-93da-092b84bf8bf5">
