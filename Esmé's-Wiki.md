@@ -247,3 +247,8 @@ https://developer.mozilla.org/en-US/docs/Web/API/Window/alert
 https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement
 .length -> https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/arguments/length
 </details>
+
+## Week 6
+<details>
+<summary></summary>
+</details>
