@@ -403,6 +403,8 @@ Ik heb dit opgelost door na het verwijderen van het account de sessie te beëind
 # Week 8
 Doelen: 
 
+Grote merge into testing
+
 <details close>
   <summary> Favorieten </summary>
 
