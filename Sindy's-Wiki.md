@@ -405,6 +405,9 @@ Doelen:
 
 Grote merge into testing
 
+git .env zichtbaar
+https://stackoverflow.com/questions/38983153/git-ignore-env-files-not-working 
+
 <details close>
   <summary> Favorieten </summary>
 
