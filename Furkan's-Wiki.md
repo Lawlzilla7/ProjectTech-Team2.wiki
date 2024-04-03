@@ -121,3 +121,69 @@ We zijn ook begonnen met de taakverdeling in GitHub projects
 Deze week hebben wij ook het begin gemaakt met het mergen van de individuele branches in de testing, Ik heb daarbij de merge conflicten opgelost omdat er uiteindelijk best wat conflicten waren omdat wij de front enders nog geen back end bestanden hadden in ons project en er moesten daarom best wat dingen verschuiven.
 ![image](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/33451668/c833b84d-f282-4298-a231-e17cf5baf353)
 
+# 1-04-24
+
+deze week ben ik verdergegaan met het samenvoegen van de secties en het verder afmaken van de bouw pagina zoals polish en zorgen dat deze pagina’s ook responsive zijn. 
+
+Ik heb zoveel mogelijk clamps proberen te gebruiken in Css zodat het soepel schaalt en ook om het gebruik van mediaquery’s ook te verminderen van dat kan snel uit de hand lopen.
+
+![responsive ](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/33451668/d9de50fc-482d-4e2a-a834-585fb1261c49)
+
+Deze week ben ik ook begonnen met het maken van de iconen van de autos en velgen voor het gebruik in de bouw pagina en boven aan de resultaten pagina. 
+
+## Resultaten pagina
+
+Voor de resultaten moest ik ervoor zorgen de resultaten van de bouw pagina werden over gegeven naar de resultaten pagina zodat je kan boven aan kan zien wat je hebt gemaakt. 
+
+Dat heb ik kunnen doen door het gebruik van de session storage met deze code
+
+```jsx
+const SendBuildData = () => {
+    console.log("body waarde = " + BodyWaarde + " Velgen waarde = " +
+        VelgenWaarde + " Kleur waarde = " + KleurWaarde);
+
+    sessionStorage.setItem('Body', BodyWaarde);
+    sessionStorage.setItem('Velgen', VelgenWaarde);
+    sessionStorage.setItem('Kleur', KleurWaarde);
+}
+const ToResults = () => {
+    location.href = 'results.html'
+}
+
+const OnLoadResults = () => {
+    let image = document.querySelector('#CarBody');
+    let image2 = document.querySelector('#CarVelgen');
+    let image3 = document.querySelector('#CarKleur');
+
+    console.log(image);
+
+    if (sessionStorage.getItem("Body") == 1) {
+        image.src = '/images/hatchback-02.png';
+    } else if (sessionStorage.getItem("Body") == 2) {
+        image.src = '/images/suv.png';
+    } else if (sessionStorage.getItem("Body") == 3) {
+        image.src = '/images/sportcar-02.png';
+    }
+
+    if (sessionStorage.getItem("Velgen") == 1) {
+        image2.src = '/images/blue.png';
+    } else if (sessionStorage.getItem("Velgen") == 2) {
+        image2.src = '/images/red.png';
+    } else if (sessionStorage.getItem("Velgen") == 3) {
+        image2.src = '/images/green.png';
+    }
+
+    if (sessionStorage.getItem("Kleur") == 1) {
+        image.style.filter = 'invert(34%) sepia(49%) saturate(7485%) hue-rotate(345deg) brightness(115%) contrast(102%)';
+    } else if (sessionStorage.getItem("Kleur") == 2) {
+        image.style.filter = 'invert(72%) sepia(74%) saturate(991%) hue-rotate(64deg) brightness(103%) contrast(101%)';
+    } else if (sessionStorage.getItem("Kleur") == 3) {
+        image.style.filter = 'invert(51%) sepia(69%) saturate(6308%) hue-rotate(209deg) brightness(106%) contrast(101%)';
+    }
+}
+```
+
+Met deze code worden de waarde opgeslagen naar de session storage in de vorm van integers dat zou moeten worden veranderd naar woorden zodat de back enders dat kunnen gebruiken voor query’s.
+
+![bouwen](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/33451668/33b00d37-979c-467b-947f-ec059c3d0a61)
+(de iconen zijn nog niet definitief)
