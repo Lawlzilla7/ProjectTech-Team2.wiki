@@ -255,3 +255,5 @@ const LoadResults = () =>{
     showResults();
 }
 ```
+
+![sortingandbuilding](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/33451668/28f75e67-cfe8-4fc6-8cd2-68ec01affd88)
