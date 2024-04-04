@@ -27,7 +27,7 @@ Markdown cheat cheet: [Hulp bij het schrijven van Markdown](https://github.com/a
   - Arrays
 
 - Les 1.2 [WG] Git & GitHub basics leren
-  - Github bestand opzetten en gezamelijke repository aanmaken. Hierin een master branch en side branches.
+  - Github bestand opzetten en gezamenlijke repository aanmaken. Hierin een master branch en side branches.
 
 - Les 1.3 [WG] JavaScript herhaling
   - Functies (parameters, return, arrow functies)
@@ -63,12 +63,12 @@ Markdown cheat cheet: [Hulp bij het schrijven van Markdown](https://github.com/a
 
 - Les 2.3 [WG] Concept eindopdracht & Verdieping Frontend
   - Verdieping frontend: Lijstjes (ListJS)
-  - Backenders richten de eerste versie van hun backend in
+  - Back-enders richten de eerste versie van hun backend in
 
 - Les 2.4 [WG] Concept eindopdracht & Verdieping Backend 
   - Verdieping kiezen en Teams indeling
   - Backend verdieping: Routes, static, templates
-  - Frontenders gaan eerste opzet voor hun component maken
+  - Front-enders gaan eerste opzet voor hun component maken
 
 </details>
 
@@ -153,7 +153,7 @@ De code ziet er dan zo uit:
 
   ### Data uit aanmeld formulier opslaan in database MongoDB
 
-Hiervoor heb ik dezelfde methode gebruikt als voor het opslaan van een film. Ik heb een neiuwe database aangemaakt genaamd 'gebruikers' met daarin een collectie genaamd 'accounts'. Momenteel bestaat het aanmaken van een account alleen maar uit een gebruikersnaam en wachtwoord. 
+Hiervoor heb ik dezelfde methode gebruikt als voor het opslaan van een film. Ik heb een nieuwe database aangemaakt genaamd 'gebruikers' met daarin een collectie genaamd 'accounts'. Momenteel bestaat het aanmaken van een account alleen maar uit een gebruikersnaam en wachtwoord. 
 
 <img width="1130" alt="aanmelden" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/55e3cd0c-7db8-4318-a1f7-50eac22bc23c">
 
@@ -205,6 +205,17 @@ Als oplossing hiervoor heb ik een variabele van de addedMovie (titel, plot en de
   <summary> XSS: Data Sanitisen </summary>
 
   ### XSS toepassen bij inloggegevens 
+
+  #### XSS bij account aanmaken
+
+Bij het aanmaken van een account moet de gebruiker zijn gebruikersnaam en wachtwoord invullen en hiermee wordt er een account aangemaakt. Deze data moet worden gesanitised, zodat bezoekers via dat inputveld geen aanslag op mijn site kunnen doen. 
+
+<img width="495" alt="xss_signup" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/260a4f9a-1ea4-4c94-b9f1-280a3d754f69">
+
+  #### XSS bij inloggen
+
+Ook bij het inloggen kan de gebruikers gegevens invoeren, daarom moet deze ingevoerde data ook gesanitesed worden voordat het verder wordt gebruikt. 
+<img width="451" alt="xss_login" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/f0756ee9-a835-4aee-94b5-37d6be14008b">
 
 </details>
 
@@ -407,13 +418,46 @@ Doelen:
 
 Grote merge into testing
 
-git .env zichtbaar
-https://stackoverflow.com/questions/38983153/git-ignore-env-files-not-working 
+<details close>
+  <summary> Grote "testing" merge </summary>
+
+  ### Item toevoegen aan favorieten
+
+
+</details>
+
+<details close>
+  <summary> .env zichtbaar </summary>
+
+  ### Security issue: .env zichtbaar
+.env bestand was zichtbaar op GitHub
+
+<img width="657" alt="env" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/1f0ff3d6-be8c-4b6c-8519-3c14c3b56bdd">
+
+Ging de .gitignore checken en ik zag dat er overal een sterretje voor stond. Hierdoor werken die bestanden niet genegeerd. 
+
+<img width="593" alt="gitignore_fout" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/dd3b7a00-c27e-4405-a216-2031bb90096e">
+
+Na de sterretjes weg te hebben gehaald en het wachtwoord veranderd te hebben, ging ik het pushen en checken of .env nog steeds op GitHub te zien was. Dit was helaas nog steeds zo, ook al stond het nu wel goed in de .gitignore. 
+
+
+  ### Oplossing
+Op google ging ik zoeken naar een oplossing voor dat mijn .env bestand nog steeds op GitHub werd vertoond, ook al staat het in de .gitignore. 
+op [stackoverflow](https://stackoverflow.com/questions/38983153/git-ignore-env-files-not-working) vond ik een antwoord hierop. Het kwam doordat .env ooit online stond, dat dat nu niet genegeerd meer wordt. Om dit op te lossen moest ik het .env bestand uit de cache verwijderen met een command. 
+
+<img width="751" alt="env_oplossing" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/446e7cf3-d4ec-4106-86f5-ba30b7cf5582">
+
+
+</details>
 
 <details close>
   <summary> Favorieten </summary>
 
   ### Item toevoegen aan favorieten
+
+Ik had een idee voor een stukje code waarmee je via een knop, met daarachter een form met een post-request en een input met subit, een item aan jouw favorieten kon toevoegen. Echter werkte dit niet meteen. Esmé ging verder met het uitwerken van de "favorieten" functie, dit was tevens ook haar taak. Hieronder is de voor mijn ideetje te zien:
+
+<img width="501" alt="favorieten_poging1" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/80cb5efd-bf5b-4605-95ac-2e43ed1d8f14">
 
 </details>
 
@@ -422,6 +466,8 @@ https://stackoverflow.com/questions/38983153/git-ignore-env-files-not-working
 
 # Week 9
 Doelen: 
+- Presentatie op 11 april
+
 
 
 ***
@@ -443,8 +489,10 @@ Doelen:
   Nb. ChatGpT en andere AI horen er ook bij.
   Nb. Vermeld de bronnen ook in je code.
 
-  1. bron 1
-  2. bron 2
-  3. ...
+  1. [Voorbeeld code voor formulier op: de project tech GitHub](https://scrimba.com/scrim/co3f042a6a22d4846e9104959).
+  2. [Informatie over node path module op: nodejs.org](https://nodejs.org/api/path.html)
+  3. [Uitleg over .replace op: Mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/replace) 
+  4. [Oplossing voor gitignore env file op: stackoverflow](https://stackoverflow.com/questions/38983153/git-ignore-env-files-not-working)
+  5. [ChatGPT 3.5](https://chat.openai.com/)
 
 </details>
