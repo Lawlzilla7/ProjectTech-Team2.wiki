@@ -187,3 +187,64 @@ Met deze code worden de waarde opgeslagen naar de session storage in de vorm van
 
 ![bouwen](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/33451668/33b00d37-979c-467b-947f-ec059c3d0a61)
 (de iconen zijn nog niet definitief)
+
+# 4-4-2024
+
+Ben verder gegaan met het werkend krijgen van het sorteren dat ging moeilijker dan verwacht omdat de list js library eerst niet wou gaan werken dat heb ik opgelost door de list code uit te voeren na dat de data wordt ingeladen.  
+
+ 
+
+```
+ // Initialize List.js for sorting and searching
+ var options = {
+		valueNames: ['merk', 'kilometers', 'Brandstof', 'Bouwjaar']
+ };
+ var carList = new List('theList', options);
+```
+
+Nu kreeg ik geen errors meer maar het werkte niet helemaal daarvoor moest ik wat bijschrijven om de knoppen ook werkend te krijgen. Nu kan je o
+
+```jsx
+// Initialize sorting based on button clicks
+var buttons = document.querySelectorAll('.sort');
+		buttons.forEach(function (button) {
+	  button.addEventListener('click', function () {
+			  var sortBy = button.getAttribute('data-sort');
+        var currentSortOrder = button.getAttribute('data-default-order') || 'asc';
+
+        carList.sort(sortBy, { order: currentSortOrder });
+        button.setAttribute('data-default-order', currentSortOrder === 'asc' ? 'desc' : 'asc');
+	      });
+});
+
+// Initialize search functionality
+var searchField = document.querySelector('.search');
+searchField.addEventListener('input', function () {
+	var searchString = this.value.toLowerCase();
+	carList.search(searchString);
+});
+```
+
+deze code zorgt ervoor dat je kan intypen kan in de zoekbalk en dat hij ook sorteert gebaseerd daarop en ook dat de knoppen sorteren wanneer je erop drukt en de richting kan omdraaien wanneer je er weer op drukt.
+
+De bouwpagina was kapot gegaan nadat we het samen hebben gevoegd en dat heb ik opgelost de bouw.ejs pagina geüpdatet met nieuwere afbeeldingen en daarna ben ik verder gegaan met de functionaliteit. Ik kwam er achter dat de script was aangepast door iemand anders en de build functie die nodig om het werkend te krijgen niet meer werd geroepen. 
+
+Nadat ik dat had opgelost werkte het versturen van de data tussen pagina’s niet meer. Om dat op te lossen moest ik de functie die de data verstuurde aanpassen dit keer met een try catch voor als het mis gaat.
+
+```jsx
+function navigateToResults() {
+    try {
+        sessionStorage.setItem('Body', BodyWaarde);
+        sessionStorage.setItem('Velgen', VelgenWaarde);
+        sessionStorage.setItem('Kleur', KleurWaarde);
+        console.log("Data stored successfully in session storage.");
+    } catch (error) {
+        console.error("Error storing data in session storage:", error);
+    }
+
+    // Navigeer naar de 'resultaten' pagina
+    window.location.href = '/results';
+}
+```
+
+Hierna werkte nog steeds niet helemaal omdat de functie niet correct werd opgeroepen ik moest daarom kijken waarom dat het geval was. Oorspronkelijk werd deze functie opgeroepen met een window.onload maar omdat dat al een keer gebeurde om de auto data op te halen kwam hij niet meer langs de OnLoadResults functie. Dat heb ik opgelost door een simpele functie aan te maken waar ik meerdere functies aan kan roepen zodat ik beide functies kan uitvoeren.
