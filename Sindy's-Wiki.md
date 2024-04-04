@@ -8,9 +8,9 @@ Link: [Mijn branch binnen het GitHub project](https://github.com/Lawlzilla7/Proj
 
 [Mijn tweede branch binnen het GitHub project](https://github.com/Lawlzilla7/ProjectTech-Team2/tree/sindy_merged)
 
-Datum: 2024
+Datum: 11-04-2024
 
-Markdown cheat cheet: [Hulp bij het schrijven van Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
+Markdown cheat sheet: [Hulp bij het schrijven van Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
 
 ***
 
@@ -416,12 +416,15 @@ Ik heb dit opgelost door na het verwijderen van het account de sessie te beëind
 # Week 8
 Doelen: 
 
-Grote merge into testing
 
 <details close>
   <summary> Grote "testing" merge </summary>
 
-  ### Item toevoegen aan favorieten
+  ### Backend code merge 1
+
+Op dinsdag 2 april hebben wij een grote merge gedaan. Hierbij heb ik mijn code naar testing gepusht en vervolgens heb ik samen met Esmé haar code ook naar testing gepushed. Hierbij hebben wij samen de merge conflicten opgelost. Dit was de eerste keer dat wij onze backend codes hebben samengevoegd. Dit is succesvol gegaan. 
+
+<img width="192" alt="grote_commit" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/4509e300-628c-4450-b043-51d68502ea16">
 
 
 </details>
@@ -458,6 +461,26 @@ op [stackoverflow](https://stackoverflow.com/questions/38983153/git-ignore-env-f
 Ik had een idee voor een stukje code waarmee je via een knop, met daarachter een form met een post-request en een input met subit, een item aan jouw favorieten kon toevoegen. Echter werkte dit niet meteen. Esmé ging verder met het uitwerken van de "favorieten" functie, dit was tevens ook haar taak. Hieronder is de voor mijn ideetje te zien:
 
 <img width="501" alt="favorieten_poging1" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/80cb5efd-bf5b-4605-95ac-2e43ed1d8f14">
+
+</details>
+
+<details close>
+  <summary> XSS </summary>
+
+  ### Extra data sanitisen
+
+Na feedback van Ivo.. 
+
+
+</details>
+
+<details close>
+  <summary> Imagemin </summary>
+
+  ### Imagemin
+
+Na feedback van Ivo.. 
+
 
 </details>
 
