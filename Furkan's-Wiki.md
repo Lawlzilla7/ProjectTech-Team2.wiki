@@ -248,3 +248,10 @@ function navigateToResults() {
 ```
 
 Hierna werkte nog steeds niet helemaal omdat de functie niet correct werd opgeroepen ik moest daarom kijken waarom dat het geval was. Oorspronkelijk werd deze functie opgeroepen met een window.onload maar omdat dat al een keer gebeurde om de auto data op te halen kwam hij niet meer langs de OnLoadResults functie. Dat heb ik opgelost door een simpele functie aan te maken waar ik meerdere functies aan kan roepen zodat ik beide functies kan uitvoeren.
+
+```jsx
+const LoadResults = () =>{
+    OnLoadResults();
+    showResults();
+}
+```
