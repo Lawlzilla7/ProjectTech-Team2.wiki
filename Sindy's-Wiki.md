@@ -5,6 +5,7 @@ CMD 2024, Jaar 2 Blok 3
 Auteur: Sindy de Jong (500895558)
 
 Link: [Mijn branch binnen het GitHub project](https://github.com/Lawlzilla7/ProjectTech-Team2/tree/Sindy)
+[Mijn tweede branch binnen het GitHub project](https://github.com/Lawlzilla7/ProjectTech-Team2/tree/Sindy_merged)
 
 Datum: 2024
 
