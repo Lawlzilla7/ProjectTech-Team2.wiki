@@ -194,7 +194,7 @@ Ben verder gegaan met het werkend krijgen van het sorteren dat ging moeilijker d
 
  
 
-```
+```jsx
  // Initialize List.js for sorting and searching
  var options = {
 		valueNames: ['merk', 'kilometers', 'Brandstof', 'Bouwjaar']
