@@ -413,8 +413,6 @@ https://stackoverflow.com/questions/38983153/git-ignore-env-files-not-working
 
   ### Item toevoegen aan favorieten
 
- ### Item verwijderen uit favorieten
-
 </details>
 
 ***
