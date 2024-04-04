@@ -469,21 +469,14 @@ Doelen:
 - Presentatie op 11 april
 
 
-
 ***
 
-
-# Week 10
-Doelen: 
-
-
-***
 
 
 # Bronnenlijst
 
 <details open>
-  <summary>continu bijhouden terwijl je werkt</summary>
+  <summary> Bronnen </summary>
 
   Nb. Wees specifiek ('css-tricks' als bron is bijv. niet specifiek genoeg). 
   Nb. ChatGpT en andere AI horen er ook bij.
