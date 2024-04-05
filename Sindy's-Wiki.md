@@ -474,10 +474,31 @@ Wij hebben erg veel afbeeldingen, omdat elke auto uit de api een eigen afbeeldin
 
 <img width="1104" alt="imagemin_error" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/f7e5cacc-b7b2-42da-ab4b-5ae77d1f2de1">
 
-Ik hebhulp gevraagd aan Ivo en hij legde mij uit dat de Imagemin module een module is die je niet constant hoeft uit te voeren, maar eigenlijk maar 1x om je plaatjes 1x kleiner te maken. Ik kwam erachter dat deze module dus anders werkt dan ik dacht en heb ervoor gekozen om deze nu niet toe te passen in het project. 
+Ik heb hulp gevraagd aan Ivo en hij legde mij uit dat de Imagemin module een module is die je niet constant hoeft uit te voeren, maar eigenlijk maar 1x om je plaatjes 1x kleiner te maken. Ik kwam erachter dat deze module dus anders werkt dan ik dacht en heb ervoor gekozen om deze nu niet toe te passen in het project. 
 
 </details>
 
+<details open>
+  <summary> Omgezette HTML pagina's </summary>
+
+ ### HTML pagina's die ik heb omgezet naar ejs en werkend heb gemaakt:
+ - Index
+ - Signup
+ - Login
+   - Logged in
+   - Notloggedin
+ - Build
+ - Account
+   - Update_email
+   - Update_password
+   - Update _ username
+   - Delete_account
+   - Account deleted
+
+</details>
+
+
+- Inleveren op zondag 7 april voor 29:59
 ***
 
 
