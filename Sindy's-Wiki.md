@@ -444,7 +444,7 @@ Ging de .gitignore checken en ik zag dat er overal een sterretje voor stond. Hie
 Na de sterretjes weg te hebben gehaald en het wachtwoord veranderd te hebben, ging ik het pushen en checken of .env nog steeds op GitHub te zien was. Dit was helaas nog steeds zo, ook al stond het nu wel goed in de .gitignore. 
 
 
-  ### Oplossing
+  #### Oplossing
 Op google ging ik zoeken naar een oplossing voor dat mijn .env bestand nog steeds op GitHub werd vertoond, ook al staat het in de .gitignore. 
 op [stackoverflow](https://stackoverflow.com/questions/38983153/git-ignore-env-files-not-working) vond ik een antwoord hierop. Het kwam doordat .env ooit online stond, dat dat nu niet genegeerd meer wordt. Om dit op te lossen moest ik het .env bestand uit de cache verwijderen met een command. 
 
