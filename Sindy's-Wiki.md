@@ -464,23 +464,17 @@ Ik had een idee voor een stukje code waarmee je via een knop, met daarachter een
 
 </details>
 
-<details close>
-  <summary> XSS </summary>
-
-  ### Extra data sanitisen
-
-Na feedback van Ivo.. 
-
-
-</details>
 
 <details close>
   <summary> Imagemin </summary>
 
-  ### Imagemin
+  ### Imagemin poging
 
-Na feedback van Ivo.. 
+Wij hebben erg veel afbeeldingen, omdat elke auto uit de api een eigen afbeelding bevat. Dit zijn er ongeveer 50. Het is veel werk om die allemaal zelf te moeten compressen, daarom wilde ik de module Imagemin proberen te gebruiken. Ik heb de code overgenomen die op de [imagemin pagina van de npmjs site](https://www.npmjs.com/package/imagemin) staat. Helaas kreeg ik hierbij een error. 
 
+<img width="1104" alt="imagemin_error" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/f7e5cacc-b7b2-42da-ab4b-5ae77d1f2de1">
+
+Ik hebhulp gevraagd aan Ivo en hij legde mij uit dat de Imagemin module een module is die je niet constant hoeft uit te voeren, maar eigenlijk maar 1x om je plaatjes 1x kleiner te maken. Ik kwam erachter dat deze module dus anders werkt dan ik dacht en heb ervoor gekozen om deze nu niet toe te passen in het project. 
 
 </details>
 
@@ -510,5 +504,6 @@ Doelen:
   3. [Uitleg over .replace op: Mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/replace) 
   4. [Oplossing voor gitignore env file op: stackoverflow](https://stackoverflow.com/questions/38983153/git-ignore-env-files-not-working)
   5. [ChatGPT 3.5](https://chat.openai.com/)
+  6. [Uitleg over imagemin op: de npmjs site](https://www.npmjs.com/package/imagemin)
 
 </details>
