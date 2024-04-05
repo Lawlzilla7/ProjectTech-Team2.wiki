@@ -418,7 +418,7 @@ Doelen:
 
 
 <details close>
-  <summary> Grote "testing" merge </summary>
+  <summary> Grote "testing" merge 1 </summary>
 
   ### Backend code merge 1
 
@@ -478,7 +478,28 @@ Ik heb hulp gevraagd aan Ivo en hij legde mij uit dat de Imagemin module een mod
 
 </details>
 
-<details open>
+
+<details close>
+  <summary> Grote "testing" merge 2 </summary>
+
+  ### Backend code merge 2
+Op vrijdag 5 april hebben wij een tweede grote merge naar testing gedaan. Hierbij heeft eerst Furkan zijn code voor build, sorteren en filteren gepusht, daarna Esmé haar backend code voor favorieten en daarna ik mijn complete backend code en alle pagina's die ik van HTML naar EJS heb omgezet. Toen ik mijn code wilde mergen kreeg ik een conflict-melding:
+
+<img width="453" alt="merge2" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/03804dfe-564e-4afa-a958-b6248488e1ca">
+
+  #### Conflicten
+Er waren een aantal conflicten die ik zelf rustig heb opgelost. Dit waren de conflicten: 
+
+<img width="501" alt="merge2_conflicten" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/ceb987fe-61cc-4f1f-9ab2-644cf8a53a82">
+
+Het mergen was succesvol gegaan. 
+
+<img width="503" alt="merge2_opgelost" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/05dde2b2-f1ca-4672-acde-5316ee5c57a7">
+
+</details>
+
+
+<details close>
   <summary> Omgezette HTML pagina's </summary>
 
  ### HTML pagina's die ik heb omgezet naar ejs en werkend heb gemaakt:
@@ -494,6 +515,15 @@ Ik heb hulp gevraagd aan Ivo en hij legde mij uit dat de Imagemin module een mod
    - Update _ username
    - Delete_account
    - Account deleted
+
+</details>
+
+<details close>
+  <summary> Main merge </summary>
+
+  ### Main merge 1
+
+
 
 </details>
 
