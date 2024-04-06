@@ -115,7 +115,7 @@ Sindy is aangesteld als de Architect, zij zorgt dat de code netjes en overzichte
 Het proces liep zowel heel soepel als af en toe wat moeizaam. Up's en downs dus! Iedereen wist wat er moest gebeuren en kon dus individueel goed aan de slag. Zoals ook bleek uit de feedback, hadden we als team af en toe wat moeite met de verbanden leggen en de communicatie wat betreft hoe we alles tot een geheel gingen maken. Dit had mede te maken met de opzet van het vak overigens, waarbij frontend en backend tegelijk aan de slag gaan, en dingen dus soms dubbel gebeurden, of juist niet gebeurden, of opnieuw moesten omdat het niet uitkwam op deze manier. Ook was er niet altijd duidelijk voor de groep wat precies viel onder backend en frontend waardoor er af en toe ook wat verwarring ontstond. Hoewel het niet helemaal vlekkeloos verlopen is, zijn we wel tevreden over het eindresultaat. Iedereen heeft een bijdrage geleverd aan ons project waar we allemaal trots op zijn. Nogmaals, iedereen wist wat er verwacht werd en kon daarmee goed aan de slag, indien er hulp nodig was konden we bij elkaar terecht en ook werden er soms taken van elkaar overgenomen als we zagen dat iemand even te veel tegelijk had.
 </details>
 
-<details><summary>Wie deed wat?></summary>
+<details><summary>Wie deed wat?</summary>
 ## Esmé
 - server opstarten (oefeningen in de les)
 - connectie met mongodb (oefeningen in de les)
