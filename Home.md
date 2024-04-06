@@ -1,9 +1,7 @@
 Welkom op de wiki van Team 2!
-# Basis
+# Starten
 
 <details><summary>Brainstorm</summary>
-
-## Brainstorm
 Tijdens de eerste les waarin wij groepen hebben gevormd zijn we aan de slag gegaan met de Brainstorm. Hieruit zijn de volgende drie ideeën gekomen, voor alle ideeën hebben we de doelgroep, interacties en look & feel uitgewerkt. 
 
 1. Wat ga ik kijken tijdens het eten? 
@@ -22,17 +20,15 @@ Tijdens de eerste les waarin wij groepen hebben gevormd zijn we aan de slag gega
 * Look & Feel - Groen, duurzaam, kwaliteit, zacht. 
 
 Uiteindelijk hebben we na deze brainstorm besproken om verder te gaan met idee twee. Binnen dit concept kunnen mensen gematcht worden met de perfecte auto.
-
 </details>
+
 <details><summary>Het concept</summary>
-## Gekozen concept
-### Welke nieuwe auto ga ik kopen?
+Welke nieuwe auto ga ik kopen?
 In ons gekozen concept kunnen gebruikers hun droomauto samenstellen. Op basis van een aantal filtermogelijkheden kunnen zij een auto samenstellen zoals zij deze zouden willen. Vervolgens wordt er door de applicatie een aantal auto's aangegeven die voldoen aan de opgegeven auto. Zo kan de gebruiker een auto vinden die te koop staat én die helemaal naar smaak zal zijn.
 
 * Doelgroep - Mensen met een rijbewijs, mensen met weinig kennis van auto's, nieuwe bestuurders.
 * Interacties - Inloggen om verschillende opties op te slaan, filteren op keuzes, auto samenstellen, auto's vergelijken, sorteren, selecteren.
 * Look & Feel - Metallic, strak, snel, donkere kleuren, veel accentkleuren.
-
 </details>
 
 <details><summary>Job Stories</summary>
@@ -163,4 +159,46 @@ Het proces liep zowel heel soepel als af en toe wat moeizaam. Up's en downs dus!
 
 ## Yani
 
+</details>
+
+<details>
+<summary>Competenties als team</summary>
+Oriënteren en begrijpen
+- tijdens de brainstorm, waarbij we de verschillende concepten bekeken aan de hand van de opdracht. Wat was geschikt? Waarin kunnen we alle verplichte componenten kwijt? Waarvan kunnen we allemaal iets leren? Welk onderwerp vinden we allemaal interessant? Welk concept vindt iedereen leuk om uit te werken?
+
+Verbeelden en conceptualiseren
+- Tijdens de tweede fase van het project, waarin we wel al een concept hebben, maar hoe nu verder? Wat is belangrijk voor onze eindgebruiker? Denk aan job stories. Waar heeft de gebruiker/doelgroep behoefte aan? Wat is nuttig en wat is minder nuttig? Wie is überhaupt onze doelgroep?
+
+Prototypen en uitwerken
+- We hebben het concept verder uitgewerkt door schetsen te maken. Hierbij hebben we gekeken naar de optimale manier om ons concept tot leven te laten komen, waarbij de gebruiker niets te kort komt en het ontwerp zal voldoen aan (bijna) alle eisen.
+
+Evalueren
+- We evalueren op basis van de job stories. Helaas hebben we geen tijd gehad om een test uit te voeren binnen de doelgroep. In de ideale situatie zouden we dit natuurlijk wel doen, om eventuele fouten of onduidelijkheden uit het ontwerp te halen. 
+- voldoet het prototype aan de randvoorwaarden (job stories)?
+
+* Als ik een nieuwe auto wil kopen, wil ik hulp krijgen, zodat ik een goede keuze kan maken
+- Voldoet. We hebben namelijk een ondersteunende tool gemaakt waarmee de gebruiker een gelimiteerd aantal opties krijgt, om het niet te overweldigend te laten worden.
+
+* Als ik een nieuwe auto wil kopen, wil ik al mijn eisen erin kunnen verwerken, zodat ik de perfecte optie heb
+- De gebruiker bouwt een auto op basis van beperkte voorkeuren maar kan vervolgens wel filteren en sorteren op meer opties. Voor elke auto zijn veel specificaties te zien waarbij de gebruiker gegarandeerd een juiste optie zal vinden
+
+* Als ik mijn droomauto zoek, dan wil ik zien welke auto's daarbij in de buurt komen, zodat ik een auto kan vinden die het meeste lijkt op mijn droomauto. 
+- Voldoet. Je kunt filteren op basis van bijvoorbeeld kilometer stand, waarbij je zelf kunt kiezen wanneer de kilometer stand te hoog wordt. Daarbij kun je auto's toevoegen aan favorieten om ze makkelijk te vergelijken. 
+
+* Als ik een nieuwe auto wil kopen, wil ik weten wat de auto allemaal kan, zodat ik een afgewogen beslissing kan maken.
+- Voldoet. Er zijn veel specificaties beschikbaar op de detail pagina. 
+
+* Als ik een nieuwe auto zoek, wil ik auto's kunnen vergelijken zodat ik weet wat de beste keuze is voor mij.
+- Voldoet. Je kunt filteren op basis van bijvoorbeeld kilometer stand, waarbij je zelf kunt kiezen wanneer de kilometer stand te hoog wordt. Daarbij kun je auto's toevoegen aan favorieten om ze makkelijk te vergelijken. 
+
+* Als ik een nieuwe auto zoek, wil ik favorieten opslaan zodat ik deze kan vergelijken bij de dealer.
+- Voldoet. Je kunt auto's toevoegen aan favorieten om ze makkelijk te vergelijken. 
+
+* Als ik een nieuwe auto zoek, wil ik kunnen filteren op prijs zodat ik een keuze kan maken binnen mijn budget.
+- Voldoet. Je kunt filteren op prijs. 
+
+* Als ik een nieuwe auto wil kopen, wil ik weten wat anderen vinden van de auto, zodat ik dat mee kan laten wegen in het maken van mijn keuze.
+- Voldoet nog niet. Indien er meer tijd beschikbaar is zou er een deel knop geïmplementeerd worden waarmee gebruikers auto's kunnen delen met anderen om meningen te vragen. Op dit moment is dit geen mogelijkheid. 
+
+In de ideale situatie zouden er meer foto's beschikbaar zijn van de auto's, zouden er meer opties zijn op de build pagina (meer typen bijvoorbeeld ipv alleen SUV, Hatchback en Coupe. Tot slot zouden we het concept meer willen uitbreiden, bijvoorbeeld door een deelknop, een optie tot kopen, contact leggen etc.
 </details>
