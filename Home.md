@@ -100,3 +100,67 @@ Esmé - API. Esmé maakt de API. Daarnaast kijkt ze naar het vertonen van plaatj
 * Welke inhoud zetten we waar? Wat gaan/kunnen we al committen naar de master? 
 * Breid de wiki wat uit, er mist nog wat informatie of het staat niet op de juiste plek. Voor nu is het nog overzichtelijk maar omdat het steeds meer wordt, let op dat het nog duidelijk wordt. 
 * Maak codeafspraken zodat je codestandaarden kunt invoegen. Linten en committen naar de main - wie gaat dat doen? is iedereen verantwoordelijk voor het eigen deel of sturen we 1 iemand als 'architect' op. 
+</details>
+
+<details><summary>Feedback verwerking</summary>
+We hebben de 'projects' functie ingesteld, waarbij iedereen zijn of haar eigen taken kan invullen. Dit heeft voor meer overzicht gezorgd binnen de groep. Iedereen weet nu van elkaar waar ze staan en wat er nog moet gebeuren, ook betreffende de team taken. Hiermee kan iedereen makkelijk en efficient aan de slag.
+
+We werken meer vanuit de mappenstructuur vanuit de backenders. Dit houdt in dat we de frontenters laten committen naar de basis van de backenders zodat de mappenstructuur overzichtelijk en kloppend blijft.
+
+Sindy is aangesteld als de Architect, zij zorgt dat de code netjes en overzichtelijk is en dat alles wat meer een geheel wordt. Esmé is aangesteld als eindverantwoordelijke voor de team wiki en het overzicht. 
+</details>
+
+# Proces
+<details><summary>Verloop</summary>
+Het proces liep zowel heel soepel als af en toe wat moeizaam. Up's en downs dus! Iedereen wist wat er moest gebeuren en kon dus individueel goed aan de slag. Zoals ook bleek uit de feedback, hadden we als team af en toe wat moeite met de verbanden leggen en de communicatie wat betreft hoe we alles tot een geheel gingen maken. Dit had mede te maken met de opzet van het vak overigens, waarbij frontend en backend tegelijk aan de slag gaan, en dingen dus soms dubbel gebeurden, of juist niet gebeurden, of opnieuw moesten omdat het niet uitkwam op deze manier. Ook was er niet altijd duidelijk voor de groep wat precies viel onder backend en frontend waardoor er af en toe ook wat verwarring ontstond. Hoewel het niet helemaal vlekkeloos verlopen is, zijn we wel tevreden over het eindresultaat. Iedereen heeft een bijdrage geleverd aan ons project waar we allemaal trots op zijn. Nogmaals, iedereen wist wat er verwacht werd en kon daarmee goed aan de slag, indien er hulp nodig was konden we bij elkaar terecht en ook werden er soms taken van elkaar overgenomen als we zagen dat iemand even te veel tegelijk had.
+</details>
+
+<details><summary>Wie deed wat?></summary>
+## Esmé
+- server opstarten (oefeningen in de les)
+- connectie met mongodb (oefeningen in de les)
+- renderen van de detail pagina
+- Id vinden dat passend is bij het resultaat waar je op klikt 
+- Gegevens ophalen uit de database
+- bookmark (favorieten) toevoegen 
+- bookmark (favorieten) verwijderen
+- Favorieten koppelen aan gebruikers
+- controle aanmaken voor of de auto wel bestaat - anders feedback met foutmelding
+- testfunctie voor tonen volledige api in JSON
+- Resultaten ophalen op basis van de build pagina
+- Statische HTML omzetten in dynamische EJS
+- Juiste gegevens uit de api toepassen op de ejs bestanden (passende resultaten laten zien en passende detailpagina geven)
+- api bouwen
+- Van resultaten en favorieten 1 pagina gemaakt, omdat dit vrijwel dezelfde pagina. Afhankelijk van de actie de passende gegevens toewijzen aan de pagina
+- error handling (oefeningen in de les)
+- webserver starten (oefeningen in de les)
+
+
+## Sindy
+- server opstarten (oefeningen in de les)
+- connectie met mongodb (oefeningen in de les)
+- account aanmaken
+- wachtwoord ophalen en wachtwoord hashen
+- Gegevens ophalen uit de database
+- inloggen met account
+- sessie aanmaken - is de gebruiker ingelogd? Op basis van of de gebruiker ingelogd is de volgende actie laten gebeuren
+- account vinden in de database
+- wachtwoord vergeten? 
+- Nieuw wachtwoord aanvragen
+- emailadres aanpassen
+- mijn account - waarin je je account gegevens kunt aanpassen
+- avatar opslaan en nieuwe avatar kiezen
+- gebruikersnaam wijzigen
+- uitloggen
+- account verwijderen
+- Statische HTML omzetten in dynamische EJS
+- error handling (oefeningen in de les)
+- webserver starten (oefeningen in de les)
+
+## Furkan
+
+## Kenza
+
+## Yani
+
+</details>
