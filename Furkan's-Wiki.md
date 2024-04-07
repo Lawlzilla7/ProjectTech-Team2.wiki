@@ -429,7 +429,7 @@ Wat er is verandert is dat strings een waarde krijgen in de change functies en d
 
 Aan het einde heb ik de laatste iconen afgemaakt zoals de laatste velgen en heb ik mijn code een beetje opgeruimd zodat het beter te lezen is 
 
-![red-icon](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/33451668/63f9f2d7-30a3-486b-993d-9fc2ad63de97)
+![red-icon](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/33451668/63f9f2d7-30a3-486b-993d-9fc2ad63de97) ![green-icon](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/33451668/be2d4adc-42f1-4300-b6db-2c1763dfd78c) ![blue-icon](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/33451668/7cb8718e-6c58-49ab-bbf7-de2daea155fb)
 
 ## Bronnenlijst
 
