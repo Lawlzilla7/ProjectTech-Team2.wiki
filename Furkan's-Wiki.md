@@ -257,3 +257,174 @@ const LoadResults = () =>{
 ```
 
 ![sortingandbuilding](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/33451668/28f75e67-cfe8-4fc6-8cd2-68ec01affd88)
+
+Als 1 van de laatste dingen die nog moesten gebeuren was gepersonaliseerde resultaten met query’s best wel belangrijk maar voordat daar aan kon beginnen moest ik uitzoeken waarom het filteren en zoeken niet meer werkte na een merge. 
+
+Het bleek uiteindelijk te liggen aan hoe de functies werden geladen en ook dat de link naar de script was verandert. 
+
+Voor het personaliseren van de resultaten kreeg binnen hoe de resultaten moesten worden toegepast worden en welke termen worden geaccepteerd door de api. 
+
+Voordat ik dat kon doen moest ik de waardes van de auto onderdelen omzetten naar een string.
+
+Daarvoor heb ik 3 strings aangemaakt en de functies die de data doorsturen moeten aanpassen
+
+```jsx
+let BodyString;
+let VelgenString;
+let KleurString;
+
+const ChangeBody = (BodyWaarde) => {
+    let image = document.querySelector('#CarBody');
+
+    if (BodyWaarde === 1) {
+        image.src = '/images/hatchback-02.png';
+        BodyString = 'hatchback';
+    } else if (BodyWaarde === 2) {
+        image.src = '/images/suv.png';
+        BodyString = 'suv';
+    } else if (BodyWaarde === 3) {
+        image.src = '/images/sportcar-02.png';
+        BodyString = 'coupe';
+    }
+
+}
+const ChangeVelg = (VelgenWaarde) => {
+    let image = document.querySelector('#CarVelgen');
+
+    if (VelgenWaarde === 1) {
+        image.src = '/images/blue.png';
+        VelgenString = 'sport';
+    } else if (VelgenWaarde === 2) {
+        image.src = '/images/red.png';
+        VelgenString = 'klassiek';
+    } else if (VelgenWaarde === 3) {
+        image.src = '/images/green.png';
+        VelgenString = 'comfort';
+    }
+}
+
+const ChangeKleur = (KleurWaarde) => {
+    let image = document.querySelector('#CarBody');
+
+    if (KleurWaarde === 1) {
+        KleurString = 'rood';
+        image.style.filter = 'invert(34%) sepia(49%) saturate(7485%) hue-rotate(345deg) brightness(115%) contrast(102%)';
+    } else if (KleurWaarde === 2) {
+        KleurString = 'groen';
+        image.style.filter = 'invert(72%) sepia(74%) saturate(991%) hue-rotate(64deg) brightness(103%) contrast(101%)';
+    } else if (KleurWaarde === 3) {
+        KleurString = 'blauw';
+        image.style.filter = 'invert(51%) sepia(69%) saturate(6308%) hue-rotate(209deg) brightness(106%) contrast(101%)';
+    }
+}
+
+// Navigeer naar de 'results' pagina via 'opslaan knop' op build pagina
+function navigateToResults() {
+    var BodyWaarde = encodeURIComponent(BodyString);
+    var VelgenWaarde = encodeURIComponent(VelgenString);
+    var KleurWaarde = encodeURIComponent(KleurString);
+
+    try {
+        sessionStorage.setItem('Body', BodyString);
+        sessionStorage.setItem('Velgen', VelgenString);
+        sessionStorage.setItem('Kleur', KleurString);
+        console.log("Data stored successfully in session storage.");
+    } catch (error) {
+        console.error("Error storing data in session storage:", error);
+    }
+
+    var url = `/results/?carrosserie=${BodyWaarde}&velgen=${VelgenWaarde}&kleur=${KleurWaarde}`;
+
+    window.location.href = url;
+}
+```
+## gepersonaliseerde resultaten
+
+Als 1 van de laatste dingen die nog moesten gebeuren was gepersonaliseerde resultaten met query’s best wel belangrijk maar voordat daar aan kon beginnen moest ik uitzoeken waarom het filteren en zoeken niet meer werkte na een merge. 
+
+Het bleek uiteindelijk te liggen aan hoe de functies werden geladen en ook dat de link naar de script was verandert. 
+
+Voor het personaliseren van de resultaten kreeg binnen hoe de resultaten moesten worden toegepast worden en welke termen worden geaccepteerd door de api. 
+
+Voordat ik dat kon doen moest ik de waardes van de auto onderdelen omzetten naar een string.
+
+Daarvoor heb ik 3 strings aangemaakt en de functies die de data doorsturen moeten aanpassen
+
+```jsx
+let BodyString;
+let VelgenString;
+let KleurString;
+
+const ChangeBody = (BodyWaarde) => {
+    let image = document.querySelector('#CarBody');
+
+    if (BodyWaarde === 1) {
+        image.src = '/images/hatchback-02.png';
+        BodyString = 'hatchback';
+    } else if (BodyWaarde === 2) {
+        image.src = '/images/suv.png';
+        BodyString = 'suv';
+    } else if (BodyWaarde === 3) {
+        image.src = '/images/sportcar-02.png';
+        BodyString = 'coupe';
+    }
+
+}
+const ChangeVelg = (VelgenWaarde) => {
+    let image = document.querySelector('#CarVelgen');
+
+    if (VelgenWaarde === 1) {
+        image.src = '/images/blue.png';
+        VelgenString = 'sport';
+    } else if (VelgenWaarde === 2) {
+        image.src = '/images/red.png';
+        VelgenString = 'klassiek';
+    } else if (VelgenWaarde === 3) {
+        image.src = '/images/green.png';
+        VelgenString = 'comfort';
+    }
+}
+
+const ChangeKleur = (KleurWaarde) => {
+    let image = document.querySelector('#CarBody');
+
+    if (KleurWaarde === 1) {
+        KleurString = 'rood';
+        image.style.filter = 'invert(34%) sepia(49%) saturate(7485%) hue-rotate(345deg) brightness(115%) contrast(102%)';
+    } else if (KleurWaarde === 2) {
+        KleurString = 'groen';
+        image.style.filter = 'invert(72%) sepia(74%) saturate(991%) hue-rotate(64deg) brightness(103%) contrast(101%)';
+    } else if (KleurWaarde === 3) {
+        KleurString = 'blauw';
+        image.style.filter = 'invert(51%) sepia(69%) saturate(6308%) hue-rotate(209deg) brightness(106%) contrast(101%)';
+    }
+}
+
+// Navigeer naar de 'results' pagina via 'opslaan knop' op build pagina
+function navigateToResults() {
+    var BodyWaarde = encodeURIComponent(BodyString);
+    var VelgenWaarde = encodeURIComponent(VelgenString);
+    var KleurWaarde = encodeURIComponent(KleurString);
+
+    try {
+        sessionStorage.setItem('Body', BodyString);
+        sessionStorage.setItem('Velgen', VelgenString);
+        sessionStorage.setItem('Kleur', KleurString);
+        console.log("Data stored successfully in session storage.");
+    } catch (error) {
+        console.error("Error storing data in session storage:", error);
+    }
+
+    var url = `/results/?carrosserie=${BodyWaarde}&velgen=${VelgenWaarde}&kleur=${KleurWaarde}`;
+
+    window.location.href = url;
+}
+```
+
+Wat er is verandert is dat strings een waarde krijgen in de change functies en de strings worden door gestuurd en ook opgeslagen in sessionstorage i.p.v. de getallen. Ik heb ook de functie aangepast voor als er iets misgaat want het kan gebeuren dat het niet kan worden opgeslagen. Aan het einde wordt de url van de gezet naar de results pagina met de juiste strings in de url zodat je andere resultaten krijgt wanneer je andere onderdelen kiest.
+
+## Laatste lootjes
+
+Aan het einde heb ik de laatste iconen afgemaakt zoals de laatste velgen en heb ik mijn code een beetje opgeruimd zodat het beter te lezen is 
+
+![red-icon.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/8a92e6dd-4d7a-48e7-9b33-e0d57b2427ac/732d6834-2514-4484-9cc4-464c897d9fee/red-icon.png)
