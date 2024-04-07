@@ -154,10 +154,13 @@ Het proces liep zowel heel soepel als af en toe wat moeizaam. Up's en downs dus!
 - webserver starten (oefeningen in de les)
 
 ## Furkan
+Gevraagd om een lijstje maar niets naar mij gestuurd.
 
 ## Kenza
+Gevraagd om een lijstje maar niets naar mij gestuurd.
 
 ## Yani
+Gevraagd om een lijstje maar niets naar mij gestuurd.
 
 </details>
 
