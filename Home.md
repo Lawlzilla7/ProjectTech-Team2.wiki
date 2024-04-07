@@ -168,6 +168,8 @@ Het proces liep zowel heel soepel als af en toe wat moeizaam. Up's en downs dus!
 - Css resultaten pagina
 - Javascript resultaten pagina 
 - Gepersonaliseerde resultaten gebaseerd op je keuze bij het bouwen met query's
+- Illustraties van de verschillende auto onderdelen
+
 
 ## Kenza
 Gevraagd om een lijstje maar niets naar mij gestuurd.
