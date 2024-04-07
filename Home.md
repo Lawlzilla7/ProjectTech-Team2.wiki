@@ -154,7 +154,20 @@ Het proces liep zowel heel soepel als af en toe wat moeizaam. Up's en downs dus!
 - webserver starten (oefeningen in de les)
 
 ## Furkan
-Gevraagd om een lijstje maar niets naar mij gestuurd.
+- api fetch (oefeningen in de les)
+- List zoeken (oefeningen in de les)
+- List sorteren (oefeningen in de les) 
+- Styling pagina's (hoofdpagina, bouwpagina en overzichtspagina)
+- Opzet styling zoals basis opzet van knoppen, achtergronden, property's etc
+- Pagina's responsive gemaakt
+- Html bouw pagina
+- Css bouw pagina
+- Javascript bouw pagina met Swiper
+- Data doorsturen tussen pagina's van bouw naar resultaten zoals de gekozen auto onderdelen
+- Html resultaten pagina
+- Css resultaten pagina
+- Javascript resultaten pagina 
+- Gepersonaliseerde resultaten gebaseerd op je keuze bij het bouwen met query's
 
 ## Kenza
 Gevraagd om een lijstje maar niets naar mij gestuurd.
