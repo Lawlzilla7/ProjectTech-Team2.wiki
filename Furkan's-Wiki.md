@@ -423,6 +423,8 @@ function navigateToResults() {
 
 Wat er is verandert is dat strings een waarde krijgen in de change functies en de strings worden door gestuurd en ook opgeslagen in sessionstorage i.p.v. de getallen. Ik heb ook de functie aangepast voor als er iets misgaat want het kan gebeuren dat het niet kan worden opgeslagen. Aan het einde wordt de url van de gezet naar de results pagina met de juiste strings in de url zodat je andere resultaten krijgt wanneer je andere onderdelen kiest.
 
+![einde](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/33451668/304e30cc-7b15-4fe3-84e5-e7d24cc8fa96)
+
 ## Laatste lootjes
 
 Aan het einde heb ik de laatste iconen afgemaakt zoals de laatste velgen en heb ik mijn code een beetje opgeruimd zodat het beter te lezen is 
