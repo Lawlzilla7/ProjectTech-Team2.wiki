@@ -4,13 +4,13 @@ CMD 2024, Jaar 2 Blok 3
 
 Auteur: Sindy de Jong (500895558)
 
-Link: [Mijn branch binnen het GitHub project](https://github.com/Lawlzilla7/ProjectTech-Team2/tree/Sindy)
+Link naar: [Mijn oefen branche](https://github.com/Lawlzilla7/ProjectTech-Team2/tree/Sindy)
 
-[Mijn tweede branch binnen het GitHub project](https://github.com/Lawlzilla7/ProjectTech-Team2/tree/sindy_merged)
+Link naar: [Mijn tweede branch binnen het GitHub project](https://github.com/Lawlzilla7/ProjectTech-Team2/tree/sindy_merged)
 
 Datum: 11-04-2024
 
-Markdown cheat sheet: [Hulp bij het schrijven van Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
+
 
 ***
 
@@ -125,6 +125,11 @@ In mijn uri verwijs in naar het wachtwoord met DB_password en in mijn .env besta
 Blijkbaar was het probleem dat ik 2x app.listen(8000) had staan in mijn server. Een helemaal bovenaan en een helemaal onderaan. Vandaar de error met "address already in use :::8000. 
 
 </details>
+
+Filmpje van een runthrough van mijn oefen branche:
+
+https://github.com/Lawlzilla7/ProjectTech-Team2/assets/150782330/1e4ded52-c874-4108-a561-6cdad80867d3
+
 
 
 ***
