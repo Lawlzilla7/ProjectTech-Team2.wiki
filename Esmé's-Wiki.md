@@ -371,7 +371,73 @@ En dit is het resultaat:
 <img width="560" alt="Scherm­afbeelding 2024-04-02 om 20 30 50" src="https://github.com/Lawlzilla7/ProjectTech-Team2/assets/112951041/83f74495-4037-4530-9f30-834e411c640c">
 
 Waarbij de aangegeven specs uit de API komen en worden getoond.
+</details>
 
+## Week 7
+<details>
+<summary>Favorieten toevoegen</summary>
+Het moeilijkste stuk moet ik nog doen. Dit is het toevoegen van favorieten.
+Het volgende is wat er moet gebeuren: er moet een item zijn dat je kunt toevoegen aan favorieten. Dit item moet je alleen kunnen opslaan als je ingelogd bent, het moet namelijk gekoppeld worden aan je account. 
+
+Ik maak een asynchrone functie onBookmark aan. Hierin wil ik eerst zorgen dat de gebruiker ingelogd is. Kijkende naar de code van Sindy, moet ik hiervoor een sessie hebben. Met if (!req.session.username)
+controleer ik of de gebruiker is ingelogd. Indien de gebruiker niet ingelogd is, wordt deze doorgestuurd naar login door return res.redirect('/login'). 
+
+Foutje! Waar ik in de start van de functie if (!req.session.username) heb toegevoegd. Blijkt nu dat dit niet genoeg is. Als ik namelijk een ID invoer die niet bestaat dan krijg ik niet het juiste resultaat. Daarom voeg ik if (!req.body.carId)) toe, zodat ook dit gecontroleerd wordt.
+
+Door _id = new ObjectId(req.body.carId + '') wordt een nieuwe Objectid aangemaakt die gekoppeld wordt aan de id van de gebruiker zodat de favoriet toegevoegd wordt aan het account. 
+
+Met deleteOne zorg ik ervoor dat de favoriet verwijderd kan worden en met InsertOne voeg ik favorieten toe. 
+</details>
+
+<details>
+<summary>Pagina's samenvoegen</summary>
+De opmaak van de resultaten pagina en de favorieten pagina zijn eigenlijk hetzelfde, alleen moet bij favorieten een 'verwijder' optie toegevoegd worden. Ik wil dus deze pagina's eigenlijk hetzelfde hebben want waarom zou je twee pagina's hebben voor iets wat vrijwel hetzelfde is. Met EJS kun je dit namelijk heel makkelijk doen, omdat je een titel bijvoorbeeld dynamisch kan maken. 
+
+met de functie onBookmark ga ik dus results.ejs renderen. Door de knop 'voeg toe aan favorieten' wel te laten leiden naar /bookmark met app.get('/bookmark', onBookmark) . in de functie onBookmark zeg ik vervolgens 	
+
+```
+res.render('pages/results', {autos, title: "Favorieten", mode: 'favorites'})
+```
+waarbij ik in het ejs bestand de titel en mode aanpas zodat dit kloppend is bij de pagina. En voor resultaten 
+```
+app.get('/results', filteredresults)
+```
+
+```
+app.get('/results', filteredresults)
+
+async function filteredresults(req, res) {
+	const database = client.db('autolijst');
+    const collection = database.collection('auto');
+	const autos = await collection.find(req.query).toArray()
+	res.render('pages/results', {autos, title: "Resultaten", mode: 'results'})
+}
+```
+
+waarbij ik hier dus meegeef dat de titel resultaten moet zijn en de mode results. Voor de opslag van de complete site is dit dus prettig, want in plaats van dat er nog een complete pagina opgeslagen moet worden, is dit compact op één pagina en veranderen alleen wat kleine elementen zoals een titel.
+</details>
+
+## Competenties
+<details>
+<summary>Compenties</summary>
+Voor het volledige beslag van de competenties die ik heb toegepast in dit project kun u mijn competentieverslag lezen, maar voor de volledigheid wilde ik het hier ook in verwerken. 
+
+**Oriënteren en Begrijpen**
+We hebben in de oriëntatiefase verschillende mogelijke concepten bedacht waarmee we allemaal naar mogelijke uitwerkingen hebben gekeken. 
+
+**Verbeelden en Conceptualiseren**
+We hebben verschillende job stories opgesteld, waarbij ik gekeken heb naar passende oplossingen om de gebruiker zo goed mogelijk te ondersteunen.
+
+**Prototypen en uitwerken**
+In het concept heb ik onderbouwde principes, conventies en best-practices op het gebied van vormgeving, interactie en techniek toegepast
+Gebruiksvriendelijkheid (Usability), Efficiënte interactie, 
+Gebruik van Frameworks en Libraries, Gegevensbeheer met Databases. 
+
+**Evalueren**
+Tijdens de feedback sessies ben ik continu bezig geweest met het bijhouden van de ontvangen feedback. Ik heb op deze momenten voornamelijk planning gerichte feedback gekregen, voornamelijk in teamverband
+
+**Samen ontwerpen**
+Ik heb de officiële feedback momenten vastgelegd en doorgegeven aan de groep wat we ermee moeten. Ook zorgde ik dat alles up to date was vóór de feedback momenten. 
 </details>
 
 
@@ -387,6 +453,11 @@ https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement
 .length -> https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/arguments/length
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleString
 https://stackoverflow.com/questions/8216918/can-i-use-conditional-statements-with-ejs-templates-in-jmvc
+https://www.geeksforgeeks.org/express-js-res-redirect-function/
+https://expressjs.com/en/resources/middleware/session.html
+https://www.mongodb.com/docs/manual/reference/method/ObjectId/
+https://www.mongodb.com/docs/manual/reference/method/db.collection.insertOne/
+https://www.mongodb.com/docs/manual/reference/method/db.collection.deleteOne/
 </details>
 
 
