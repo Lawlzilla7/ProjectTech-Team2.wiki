@@ -431,3 +431,10 @@ Aan het einde heb ik de laatste iconen afgemaakt zoals de laatste velgen en heb 
 
 ![red-icon](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/33451668/63f9f2d7-30a3-486b-993d-9fc2ad63de97)
 
+## Bronnenlijst
+
+- *Free Vector | Pack of nine car silhouettes*. (2017, 28 maart). Freepik. https://www.freepik.com/free-vector/pack-nine-car-silhouettes_1080562.htm#query=car%20icon%20png&position=28&from_view=keyword&track=ais&uuid=2084bba5-05fa-47d5-8b61-fb36fb7c98b9%22
+- Strömberg, J. (z.d.). *List.js*. https://listjs.com/docs/
+- *Swiper API*. (z.d.). Swiper. https://swiperjs.com/swiper-api
+- Nolimits4web. (z.d.). *GitHub - nolimits4web/swiper: Most modern mobile touch slider with hardware accelerated transitions*. GitHub. https://github.com/nolimits4web/swiper
+-
