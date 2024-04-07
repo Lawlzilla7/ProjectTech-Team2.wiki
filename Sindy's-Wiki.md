@@ -6,7 +6,7 @@ Auteur: Sindy de Jong (500895558)
 
 Link naar: [Mijn oefen branche](https://github.com/Lawlzilla7/ProjectTech-Team2/tree/Sindy)
 
-Link naar: [Mijn tweede branch binnen het GitHub project](https://github.com/Lawlzilla7/ProjectTech-Team2/tree/sindy_merged)
+Link naar: [Mijn branch binnen ons GitHub project](https://github.com/Lawlzilla7/ProjectTech-Team2/tree/sindy_merged)
 
 Datum: 11-04-2024
 
