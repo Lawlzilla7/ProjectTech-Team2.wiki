@@ -427,4 +427,5 @@ Wat er is verandert is dat strings een waarde krijgen in de change functies en d
 
 Aan het einde heb ik de laatste iconen afgemaakt zoals de laatste velgen en heb ik mijn code een beetje opgeruimd zodat het beter te lezen is 
 
-![red-icon.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/8a92e6dd-4d7a-48e7-9b33-e0d57b2427ac/732d6834-2514-4484-9cc4-464c897d9fee/red-icon.png)
+![red-icon](https://github.com/Lawlzilla7/ProjectTech-Team2/assets/33451668/63f9f2d7-30a3-486b-993d-9fc2ad63de97)
+
